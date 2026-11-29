@@ -147,6 +147,7 @@ Tools for creating images from text, editing photos, and generating art.
 | [Krea AI](https://krea.ai) | Real-time AI image generation | 💰 🌐 |
 | [Flux](https://flux.dev) | High-quality open-weight image model by Black Forest Labs | 💰 🌐 |
 | [Recraft](https://www.recraft.ai) | Design-focused image generation with vector (SVG) output | 💰 🌐 |
+| [Nor Canvas](https://norcanvas.com/) | Hosted infinite-canvas workbench for AI images, text, and short videos | 💵 🌐 |
 
 ### Open Source / Self-Hosted
 
