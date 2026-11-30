@@ -147,6 +147,7 @@ Tools for creating images from text, editing photos, and generating art.
 | [Krea AI](https://krea.ai) | Real-time AI image generation | 💰 🌐 |
 | [Flux](https://flux.dev) | High-quality open-weight image model by Black Forest Labs | 💰 🌐 |
 | [Recraft](https://www.recraft.ai) | Design-focused image generation with vector (SVG) output | 💰 🌐 |
+| [SharkFoto AI Background Remover](https://sharkfoto.com/ai/image/background-remover/) | Remove photo backgrounds and export transparent PNGs | 💰 🌐 |
 
 ### Open Source / Self-Hosted
 
