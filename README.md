@@ -429,6 +429,8 @@ Model Context Protocol servers, clients, and ecosystem tools.
 
 <div align="right"><a href="#contents">Back to top</a></div>
 
+
+| [ViralForge](https://github.com/fendouai/ViralForge) | Local video structure analysis and editable project exports via MCP | 🟢 🔓 ⌨️ |
 ## AI Design & UI
 
 AI-powered design, prototyping, and UI development tools.
