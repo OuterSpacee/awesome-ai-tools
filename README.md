@@ -139,6 +139,7 @@ Tools for creating images from text, editing photos, and generating art.
 | [DALL-E](https://openai.com/dall-e-3) | OpenAI image generation, integrated into ChatGPT | 💰 🌐 |
 | [Adobe Firefly](https://firefly.adobe.com) | Commercial-safe AI image generation | 💰 🌐 |
 | [Ideogram](https://ideogram.ai) | AI art with excellent text rendering | 💰 🌐 |
+| [Ima Studio](https://www.imastudio.com/) | Generate and edit images and videos with an AI agent on one canvas. | 💵 🌐 |
 | [Leonardo AI](https://leonardo.ai) | Generous free tier image generation | 💰 🌐 |
 | [Microsoft Designer](https://designer.microsoft.com) | AI image generation with templates | 💰 🌐 |
 | [MyPhotoAI](https://myphotoai.io/) | Turn your selfies into AI headshots and portraits. | 💵 🌐 |
