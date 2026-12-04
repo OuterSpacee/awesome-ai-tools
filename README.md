@@ -421,6 +421,7 @@ Model Context Protocol servers, clients, and ecosystem tools.
 | [MCP Specification](https://github.com/modelcontextprotocol/modelcontextprotocol) | The official MCP protocol spec (Linux Foundation) | 🟢 🔓 |
 | [MCP Servers](https://github.com/modelcontextprotocol/servers) | Official reference MCP server implementations | 🟢 🔓 |
 | [Awesome MCP Servers](https://github.com/punkpeye/awesome-mcp-servers) | Curated list of MCP servers | 🟢 🔓 |
+| [Emisar](https://emisar.dev/) | Policy-checked infrastructure actions over MCP with approvals and audit logs. | 💰 🌐 |
 | [mcp-framework](https://github.com/QuantGeekDev/mcp-framework) | Fast MCP server building framework | 🟢 🔓 |
 | [FastMCP](https://github.com/PrefectHQ/fastmcp) | Python framework for building MCP servers quickly | 🟢 🔓 |
 | [OrkasVideoStudio](https://github.com/Orkas-AI/Orkas-VideoStudio) | Local-first video composition and editing via CLI, MCP and plan.json timelines. | 🔓 ⌨️ |
