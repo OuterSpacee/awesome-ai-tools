@@ -448,6 +448,7 @@ AI-powered design, prototyping, and UI development tools.
 | [Penpot](https://github.com/penpot/penpot) | Open-source design and prototyping platform | 🟢 🔓 🌐 |
 | [shadcn/ui](https://github.com/shadcn-ui/ui) | Beautiful, copy-paste UI components | 🟢 🔓 |
 | [Stitch](https://stitch.withgoogle.com) | Google's AI design system tool | 💰 🌐 |
+| [Kite](https://kite.new) | Design canvas where AI agents draw editable layers via hosted MCP | 💰 🌐 🖥️ |
 
 <div align="right"><a href="#contents">Back to top</a></div>
 
