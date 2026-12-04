@@ -31,16 +31,21 @@ A tool should meet these criteria:
 | [Tool Name](https://github.com/org/repo) | Brief description (max 80 chars) | 🟢 🔓 |
 ```
 
-### Icons:
-| Icon | When to Use |
-|------|-------------|
-| 🟢 | Completely free, no paid tier |
-| 💰 | Has a free tier, but also paid plans |
-| 💵 | Paid only, no free tier |
-| 🔓 | Open source (has public source code) |
-| 🌐 | Web-based / browser |
-| 🖥️ | Desktop application |
-| ⌨️ | CLI / Terminal tool |
+### Access column
+
+Write the access marks as the emoji below. They are shorthand: `python scripts/build.py` turns them into the
+drawn icons, redraws the section banners and refreshes every tool count. You don't have to run it yourself;
+it is run after a pull request is merged.
+
+| Write | Shown as | When to use |
+|-------|----------|-------------|
+| 🟢 | ![Free](assets/access/free.svg) | Completely free, no paid tier |
+| 💰 | ![Free tier](assets/access/free-tier.svg) | Has a free tier, but also paid plans |
+| 💵 | ![Paid](assets/access/paid.svg) | Paid only, no free tier |
+| 🔓 | ![Open source](assets/access/open-source.svg) | Open source (has public source code) |
+| 🌐 | ![Web](assets/access/web.svg) | Web-based / browser |
+| 🖥️ | ![Desktop](assets/access/desktop.svg) | Desktop application |
+| ⌨️ | ![CLI](assets/access/cli.svg) | CLI / Terminal tool |
 
 ## Quality Standards
 
