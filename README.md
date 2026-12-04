@@ -34,7 +34,7 @@ If the list saves you time, a star helps other people find it.
 
 General-purpose AI chat interfaces and personal assistants.
 
-| Tool | Description | Access |
+| Tool | Description | Access&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; |
 |------|-------------|--------|
 | [ChatGPT](https://chatgpt.com) | OpenAI's conversational AI with GPT-5 | 💰 🌐 🖥️ |
 | [Claude](https://claude.ai) | Anthropic's AI assistant, strong at reasoning and code | 💰 🌐 🖥️ |
@@ -61,7 +61,7 @@ AI-powered coding assistants, IDEs, and development tools.
 
 ### IDE & Editor Integrations
 
-| Tool | Description | Access |
+| Tool | Description | Access&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; |
 |------|-------------|--------|
 | [Claude Code](https://claude.ai/code) | Terminal-native agentic coding with Claude | 💰 ⌨️ 🖥️ |
 | [Cursor](https://cursor.com) | AI-native IDE (VS Code fork) with full codebase understanding | 💰 🖥️ |
@@ -83,7 +83,7 @@ AI-powered coding assistants, IDEs, and development tools.
 
 ### Code Generation & Review
 
-| Tool | Description | Access |
+| Tool | Description | Access&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; |
 |------|-------------|--------|
 | [OpenAI Codex](https://openai.com/index/openai-codex/) | Autonomous coding agent from OpenAI | 💰 🌐 |
 | [Replit Agent](https://replit.com) | Build and deploy apps from natural language | 💰 🌐 |
@@ -102,7 +102,7 @@ Tools for creating images from text, editing photos, and generating art.
 
 ### Cloud Services
 
-| Tool | Description | Access |
+| Tool | Description | Access&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; |
 |------|-------------|--------|
 | [Midjourney](https://midjourney.com) | Highest quality artistic image generation | 💵 🌐 |
 | [DALL-E](https://openai.com/dall-e-3) | OpenAI image generation, integrated into ChatGPT | 💰 🌐 |
@@ -120,7 +120,7 @@ Tools for creating images from text, editing photos, and generating art.
 
 ### Open Source / Self-Hosted
 
-| Tool | Description | Access |
+| Tool | Description | Access&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; |
 |------|-------------|--------|
 | [Stable Diffusion](https://github.com/CompVis/stable-diffusion) | The most popular open-source image generation model | 🟢 🔓 |
 | [AUTOMATIC1111 WebUI](https://github.com/AUTOMATIC1111/stable-diffusion-webui) | Feature-rich web UI for Stable Diffusion | 🟢 🔓 🌐 |
@@ -137,7 +137,7 @@ Text-to-video, image-to-video, and AI video editing tools.
 
 ### Cloud Services
 
-| Tool | Description | Access |
+| Tool | Description | Access&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; |
 |------|-------------|--------|
 | [Clout](https://tryclout.ai/) | AI characters, image/video generation, and faceless content workflows | 💵 🌐 |
 | [Sora](https://sora.com) | OpenAI's video generation model | 💵 🌐 |
@@ -154,7 +154,7 @@ Text-to-video, image-to-video, and AI video editing tools.
 
 ### Open Source / Self-Hosted
 
-| Tool | Description | Access |
+| Tool | Description | Access&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; |
 |------|-------------|--------|
 | [Open-Sora](https://github.com/hpcaitech/Open-Sora) | Open-source Sora replication (text/image/video-to-video) | 🟢 🔓 |
 | [HunyuanVideo](https://github.com/Tencent-Hunyuan/HunyuanVideo) | Tencent's open-source video generation model | 🟢 🔓 |
@@ -170,7 +170,7 @@ Text-to-video, image-to-video, and AI video editing tools.
 
 Voice generation, music creation, audio editing, and speech-to-text tools.
 
-| Tool | Description | Access |
+| Tool | Description | Access&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; |
 |------|-------------|--------|
 | [ElevenLabs](https://elevenlabs.io) | Industry-leading voice synthesis and cloning | 💰 🌐 |
 | [Suno](https://suno.com) | Full song generation from text prompts | 💰 🌐 |
@@ -192,7 +192,7 @@ Voice generation, music creation, audio editing, and speech-to-text tools.
 
 AI tools for writing, editing, content creation, and copywriting.
 
-| Tool | Description | Access |
+| Tool | Description | Access&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; |
 |------|-------------|--------|
 | [Grammarly](https://grammarly.com) | AI writing assistant with grammar and style checks | 💰 🌐 🖥️ |
 | [ResumeAI](https://withresumeai.com/) | AI resume builder + free ATS checker | 💰 🌐 |
@@ -214,7 +214,7 @@ AI tools for writing, editing, content creation, and copywriting.
 
 AI-powered search engines and research tools.
 
-| Tool | Description | Access |
+| Tool | Description | Access&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; |
 |------|-------------|--------|
 | [Perplexity](https://perplexity.ai) | AI search with source citations and deep research | 💰 🌐 |
 | [Google AI Overview](https://google.com) | AI-generated summaries in Google Search | 🟢 🌐 |
@@ -234,7 +234,7 @@ AI-powered search engines and research tools.
 
 Note-taking, meeting tools, task management, and workflow enhancement.
 
-| Tool | Description | Access |
+| Tool | Description | Access&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; |
 |------|-------------|--------|
 | [Beautiful.ai](https://beautiful.ai) | AI presentation design | 💰 🌐 |
 | [Codex Quota Overlay](https://github.com/cpys/codex-quota-overlay) | Open-source Windows desktop companion for tracking Codex quota and reset times | 🟢 🔓 🖥️ |
@@ -259,7 +259,7 @@ Note-taking, meeting tools, task management, and workflow enhancement.
 
 Frameworks and tools for building autonomous AI agents.
 
-| Tool | Description | Access |
+| Tool | Description | Access&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; |
 |------|-------------|--------|
 | [LangChain](https://github.com/langchain-ai/langchain) | Most popular LLM app framework (47M+ PyPI downloads) | 🟢 🔓 |
 | [LangGraph](https://github.com/langchain-ai/langgraph) | Stateful multi-agent orchestration | 🟢 🔓 |
@@ -287,7 +287,7 @@ Frameworks and tools for building autonomous AI agents.
 
 No-code/low-code AI automation platforms.
 
-| Tool | Description | Access |
+| Tool | Description | Access&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; |
 |------|-------------|--------|
 | [n8n](https://github.com/n8n-io/n8n) | Open-source workflow automation with 400+ integrations | 🟢 🔓 🌐 |
 | [Langflow](https://github.com/langflow-ai/langflow) | Visual LLM app builder (drag-and-drop) | 🟢 🔓 🌐 |
@@ -327,7 +327,7 @@ Leading open-weight language models you can run locally or self-host.
 
 Tools for running and serving AI models locally or in production.
 
-| Tool | Description | Access |
+| Tool | Description | Access&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; |
 |------|-------------|--------|
 | [Ollama](https://github.com/ollama/ollama) | Dead-simple local LLM runner with one-line install | 🟢 🔓 ⌨️ |
 | [llama.cpp](https://github.com/ggml-org/llama.cpp) | C/C++ LLM inference (CPU/GPU/Apple Silicon) | 🟢 🔓 |
@@ -346,7 +346,7 @@ Tools for running and serving AI models locally or in production.
 
 Libraries and frameworks for building AI/ML applications.
 
-| Tool | Description | Access |
+| Tool | Description | Access&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; |
 |------|-------------|--------|
 | [Transformers](https://github.com/huggingface/transformers) | Industry-standard ML model library (100k+ models) | 🟢 🔓 |
 | [PyTorch](https://github.com/pytorch/pytorch) | Most popular deep learning framework | 🟢 🔓 |
@@ -367,7 +367,7 @@ Libraries and frameworks for building AI/ML applications.
 
 Retrieval-augmented generation tools and vector storage.
 
-| Tool | Description | Access |
+| Tool | Description | Access&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; |
 |------|-------------|--------|
 | [Qdrant](https://github.com/qdrant/qdrant) | High-performance vector database (Rust) | 🟢 🔓 |
 | [ChromaDB](https://github.com/chroma-core/chroma) | Lightweight, developer-friendly vector store | 🟢 🔓 |
@@ -386,7 +386,7 @@ Retrieval-augmented generation tools and vector storage.
 
 Model Context Protocol servers, clients, and ecosystem tools.
 
-| Tool | Description | Access |
+| Tool | Description | Access&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; |
 |------|-------------|--------|
 | [MCP Specification](https://github.com/modelcontextprotocol/modelcontextprotocol) | The official MCP protocol spec (Linux Foundation) | 🟢 🔓 |
 | [MCP Servers](https://github.com/modelcontextprotocol/servers) | Official reference MCP server implementations | 🟢 🔓 |
@@ -413,7 +413,7 @@ Model Context Protocol servers, clients, and ecosystem tools.
 
 AI-powered design, prototyping, and UI development tools.
 
-| Tool | Description | Access |
+| Tool | Description | Access&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; |
 |------|-------------|--------|
 | [Aurcue](https://www.aurcue.com) | AI personal styling reports from user photos | 💰 🌐 |
 | [DESIGN:OS Studio](https://jangtrinh.github.io/design-os-studio/) | Free native design app that opens and saves .fig files and ships an MCP server | 🟢 🖥️ |
@@ -433,7 +433,7 @@ AI-powered design, prototyping, and UI development tools.
 
 AI-powered data analysis, visualization, and business intelligence.
 
-| Tool | Description | Access |
+| Tool | Description | Access&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; |
 |------|-------------|--------|
 | [Julius AI](https://julius.ai) | AI data analysis and visualization | 💰 🌐 |
 | [Obviously AI](https://obviously.ai) | No-code ML predictions | 💰 🌐 |
@@ -450,7 +450,7 @@ AI-powered data analysis, visualization, and business intelligence.
 
 AI-powered security tools and AI security testing.
 
-| Tool | Description | Access |
+| Tool | Description | Access&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; |
 |------|-------------|--------|
 | [Garak](https://github.com/NVIDIA/garak) | LLM vulnerability scanner | 🟢 🔓 |
 | [LLM Guard](https://github.com/protectai/llm-guard) | Security toolkit for LLM interactions | 🟢 🔓 |
@@ -465,7 +465,7 @@ AI-powered security tools and AI security testing.
 
 Complete AI platforms you can run on your own infrastructure.
 
-| Tool | Description | Access |
+| Tool | Description | Access&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; |
 |------|-------------|--------|
 | [Open WebUI](https://github.com/open-webui/open-webui) | Full-featured ChatGPT alternative (124k+ stars) | 🟢 🔓 🌐 |
 | [Ollama](https://github.com/ollama/ollama) | Run any LLM locally with one command | 🟢 🔓 ⌨️ |
