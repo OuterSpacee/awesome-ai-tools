@@ -54,7 +54,7 @@ General-purpose AI chat interfaces and personal assistants.
 | [Grok](https://grok.com) | xAI's conversational AI with real-time X and web access | ![Free tier](assets/access/free-tier.svg) ![Web](assets/access/web.svg) |
 | [Le Chat](https://chat.mistral.ai) | Mistral's AI assistant with web search and canvas | ![Free tier](assets/access/free-tier.svg) ![Web](assets/access/web.svg) |
 
-<div align="right"><a href="#contents">Back to top</a></div>
+<p align="right"><a href="#contents">Back to top</a></p>
 
 <a name="ai-coding-tools"></a>
 <img src="assets/sections/ai-coding-tools.svg" alt="AI Coding Tools" width="100%">
@@ -96,7 +96,7 @@ AI-powered coding assistants, IDEs, and development tools.
 | [OpenHands](https://github.com/OpenHands/OpenHands) | Open-source autonomous software engineering agent | ![Free](assets/access/free.svg) ![Open source](assets/access/open-source.svg) ![Web](assets/access/web.svg) |
 | [Goose](https://github.com/aaif-goose/goose) | Extensible open-source local AI agent for engineering tasks | ![Free](assets/access/free.svg) ![Open source](assets/access/open-source.svg) ![CLI](assets/access/cli.svg) |
 
-<div align="right"><a href="#contents">Back to top</a></div>
+<p align="right"><a href="#contents">Back to top</a></p>
 
 <a name="ai-image-generation"></a>
 <img src="assets/sections/ai-image-generation.svg" alt="AI Image Generation" width="100%">
@@ -132,7 +132,7 @@ Tools for creating images from text, editing photos, and generating art.
 | [InvokeAI](https://github.com/invoke-ai/InvokeAI) | Professional creative AI toolkit | ![Free](assets/access/free.svg) ![Open source](assets/access/open-source.svg) ![Desktop](assets/access/desktop.svg) |
 | [Draw Things](https://drawthings.ai) | AI image generation on Apple Silicon | ![Free](assets/access/free.svg) ![Desktop](assets/access/desktop.svg) |
 
-<div align="right"><a href="#contents">Back to top</a></div>
+<p align="right"><a href="#contents">Back to top</a></p>
 
 <a name="ai-video-generation"></a>
 <img src="assets/sections/ai-video-generation.svg" alt="AI Video Generation" width="100%">
@@ -168,7 +168,7 @@ Text-to-video, image-to-video, and AI video editing tools.
 | [CogVideo](https://github.com/zai-org/CogVideo) | Open-source text-to-video by Tsinghua | ![Free](assets/access/free.svg) ![Open source](assets/access/open-source.svg) |
 | [SkyReels](https://github.com/SkyworkAI/SkyReels-V1) | Open-source video generation model | ![Free](assets/access/free.svg) ![Open source](assets/access/open-source.svg) |
 
-<div align="right"><a href="#contents">Back to top</a></div>
+<p align="right"><a href="#contents">Back to top</a></p>
 
 <a name="ai-audio--music"></a>
 <img src="assets/sections/ai-audio--music.svg" alt="AI Audio & Music" width="100%">
@@ -191,7 +191,7 @@ Voice generation, music creation, audio editing, and speech-to-text tools.
 | [AssemblyAI](https://assemblyai.com) | Speech-to-text with speaker diarization | ![Free tier](assets/access/free-tier.svg) ![Web](assets/access/web.svg) |
 | [Kokoro](https://github.com/hexgrad/kokoro) | Lightweight open-weight text-to-speech model (82M) | ![Free](assets/access/free.svg) ![Open source](assets/access/open-source.svg) |
 
-<div align="right"><a href="#contents">Back to top</a></div>
+<p align="right"><a href="#contents">Back to top</a></p>
 
 <a name="ai-writing--content"></a>
 <img src="assets/sections/ai-writing--content.svg" alt="AI Writing & Content" width="100%">
@@ -214,7 +214,7 @@ AI tools for writing, editing, content creation, and copywriting.
 | [ImagineYourBook](https://www.imagineyourbook.com/) | Drafts a full-length book from one brief, with Word and EPUB export | ![Free tier](assets/access/free-tier.svg) ![Web](assets/access/web.svg) |
 | [Lex](https://lex.page) | Minimalist AI-enhanced writing editor | ![Free tier](assets/access/free-tier.svg) ![Web](assets/access/web.svg) |
 
-<div align="right"><a href="#contents">Back to top</a></div>
+<p align="right"><a href="#contents">Back to top</a></p>
 
 <a name="ai-search-engines"></a>
 <img src="assets/sections/ai-search-engines.svg" alt="AI Search Engines" width="100%">
@@ -235,7 +235,7 @@ AI-powered search engines and research tools.
 | [Consensus](https://consensus.app) | AI search through scientific papers | ![Free tier](assets/access/free-tier.svg) ![Web](assets/access/web.svg) |
 | [SearXNG](https://github.com/searxng/searxng) | Self-hosted, privacy-respecting metasearch engine | ![Free](assets/access/free.svg) ![Open source](assets/access/open-source.svg) ![Web](assets/access/web.svg) |
 
-<div align="right"><a href="#contents">Back to top</a></div>
+<p align="right"><a href="#contents">Back to top</a></p>
 
 <a name="ai-productivity"></a>
 <img src="assets/sections/ai-productivity.svg" alt="AI Productivity" width="100%">
@@ -261,7 +261,7 @@ Note-taking, meeting tools, task management, and workflow enhancement.
 | [Slidev](https://github.com/slidevjs/slidev) | Developer-friendly presentation tool | ![Free](assets/access/free.svg) ![Open source](assets/access/open-source.svg) ![Web](assets/access/web.svg) |
 | [tl;dv](https://tldv.io) | AI meeting recorder and summarizer | ![Free tier](assets/access/free-tier.svg) ![Web](assets/access/web.svg) |
 
-<div align="right"><a href="#contents">Back to top</a></div>
+<p align="right"><a href="#contents">Back to top</a></p>
 
 <a name="ai-agent-frameworks"></a>
 <img src="assets/sections/ai-agent-frameworks.svg" alt="AI Agent Frameworks" width="100%">
@@ -290,7 +290,7 @@ Frameworks and tools for building autonomous AI agents.
 | [Agno](https://github.com/agno-agi/agno) | Build multi-agent systems with memory, knowledge and tools | ![Free](assets/access/free.svg) ![Open source](assets/access/open-source.svg) |
 | [Agent Barn](https://github.com/aai-labs/agent-barn) | Open-source control plane for AI agents on your own Kubernetes | ![Free](assets/access/free.svg) ![Open source](assets/access/open-source.svg) |
 
-<div align="right"><a href="#contents">Back to top</a></div>
+<p align="right"><a href="#contents">Back to top</a></p>
 
 <a name="ai-workflow-automation"></a>
 <img src="assets/sections/ai-workflow-automation.svg" alt="AI Workflow Automation" width="100%">
@@ -309,7 +309,7 @@ No-code/low-code AI automation platforms.
 | [Make](https://make.com) | Visual automation platform | ![Free tier](assets/access/free-tier.svg) ![Web](assets/access/web.svg) |
 | [Rivet](https://github.com/Ironclad/rivet) | Visual AI agent builder and debugger | ![Free](assets/access/free.svg) ![Open source](assets/access/open-source.svg) ![Desktop](assets/access/desktop.svg) |
 
-<div align="right"><a href="#contents">Back to top</a></div>
+<p align="right"><a href="#contents">Back to top</a></p>
 
 <a name="open-source-llms"></a>
 <img src="assets/sections/open-source-llms.svg" alt="Open Source LLMs" width="100%">
@@ -332,7 +332,7 @@ Leading open-weight language models you can run locally or self-host.
 | [gpt-oss](https://github.com/openai/gpt-oss) | OpenAI | 20B / 120B (MoE) | Apache 2.0 open-weight reasoning models |
 | [Kimi K2](https://github.com/MoonshotAI/Kimi-K2) | Moonshot AI | 1T MoE (32B active) | Strong agentic and coding performance |
 
-<div align="right"><a href="#contents">Back to top</a></div>
+<p align="right"><a href="#contents">Back to top</a></p>
 
 <a name="model-serving--inference"></a>
 <img src="assets/sections/model-serving--inference.svg" alt="Model Serving & Inference" width="100%">
@@ -352,7 +352,7 @@ Tools for running and serving AI models locally or in production.
 | [TensorRT-LLM](https://github.com/NVIDIA/TensorRT-LLM) | NVIDIA's optimized LLM inference | ![Free](assets/access/free.svg) ![Open source](assets/access/open-source.svg) |
 | [Text Generation Inference](https://github.com/huggingface/text-generation-inference) | Hugging Face's production inference server | ![Free](assets/access/free.svg) ![Open source](assets/access/open-source.svg) |
 
-<div align="right"><a href="#contents">Back to top</a></div>
+<p align="right"><a href="#contents">Back to top</a></p>
 
 <a name="ai-development-frameworks"></a>
 <img src="assets/sections/ai-development-frameworks.svg" alt="AI Development Frameworks" width="100%">
@@ -374,7 +374,7 @@ Libraries and frameworks for building AI/ML applications.
 | [Vercel AI SDK](https://github.com/vercel/ai) | TypeScript toolkit for building AI apps and agents | ![Free](assets/access/free.svg) ![Open source](assets/access/open-source.svg) |
 | [Langfuse](https://github.com/langfuse/langfuse) | Open-source LLM observability, evals and prompt management | ![Free](assets/access/free.svg) ![Open source](assets/access/open-source.svg) ![Web](assets/access/web.svg) |
 
-<div align="right"><a href="#contents">Back to top</a></div>
+<p align="right"><a href="#contents">Back to top</a></p>
 
 <a name="rag--vector-databases"></a>
 <img src="assets/sections/rag--vector-databases.svg" alt="RAG & Vector Databases" width="100%">
@@ -394,7 +394,7 @@ Retrieval-augmented generation tools and vector storage.
 | [Unstructured](https://github.com/Unstructured-IO/unstructured) | Extract data from any document format | ![Free](assets/access/free.svg) ![Open source](assets/access/open-source.svg) |
 | [Docling](https://github.com/docling-project/docling) | Document parsing for AI pipelines | ![Free](assets/access/free.svg) ![Open source](assets/access/open-source.svg) |
 
-<div align="right"><a href="#contents">Back to top</a></div>
+<p align="right"><a href="#contents">Back to top</a></p>
 
 <a name="mcp-servers--tools"></a>
 <img src="assets/sections/mcp-servers--tools.svg" alt="MCP Servers & Tools" width="100%">
@@ -422,7 +422,7 @@ Model Context Protocol servers, clients, and ecosystem tools.
 | [ViralForge](https://github.com/fendouai/ViralForge) | Local video structure analysis and editable project exports via MCP | ![Free](assets/access/free.svg) ![Open source](assets/access/open-source.svg) ![CLI](assets/access/cli.svg) |
 | [BashCut](https://github.com/dongnguyenvie/BashCut) | Native macOS video editor driven by agents via CLI and MCP | ![Free](assets/access/free.svg) ![Open source](assets/access/open-source.svg) ![Desktop](assets/access/desktop.svg) ![CLI](assets/access/cli.svg) |
 
-<div align="right"><a href="#contents">Back to top</a></div>
+<p align="right"><a href="#contents">Back to top</a></p>
 
 <a name="ai-design--ui"></a>
 <img src="assets/sections/ai-design--ui.svg" alt="AI Design & UI" width="100%">
@@ -443,7 +443,7 @@ AI-powered design, prototyping, and UI development tools.
 | [Stitch](https://stitch.withgoogle.com) | Google's AI design system tool | ![Free tier](assets/access/free-tier.svg) ![Web](assets/access/web.svg) |
 | [Kite](https://kite.new) | Design canvas where AI agents draw editable layers via hosted MCP | ![Free tier](assets/access/free-tier.svg) ![Web](assets/access/web.svg) ![Desktop](assets/access/desktop.svg) |
 
-<div align="right"><a href="#contents">Back to top</a></div>
+<p align="right"><a href="#contents">Back to top</a></p>
 
 <a name="ai-data--analytics"></a>
 <img src="assets/sections/ai-data--analytics.svg" alt="AI Data & Analytics" width="100%">
@@ -461,7 +461,7 @@ AI-powered data analysis, visualization, and business intelligence.
 | [Metabase](https://github.com/metabase/metabase) | Open-source BI with AI features | ![Free](assets/access/free.svg) ![Open source](assets/access/open-source.svg) ![Web](assets/access/web.svg) |
 | [Apache Superset](https://github.com/apache/superset) | Modern data exploration and visualization | ![Free](assets/access/free.svg) ![Open source](assets/access/open-source.svg) ![Web](assets/access/web.svg) |
 
-<div align="right"><a href="#contents">Back to top</a></div>
+<p align="right"><a href="#contents">Back to top</a></p>
 
 <a name="ai-security"></a>
 <img src="assets/sections/ai-security.svg" alt="AI Security" width="100%">
@@ -477,7 +477,7 @@ AI-powered security tools and AI security testing.
 | [Lakera Guard](https://lakera.ai) | Real-time AI content security | ![Free tier](assets/access/free-tier.svg) ![Web](assets/access/web.svg) |
 | [Snyk](https://snyk.io) | AI-powered code security scanning | ![Free tier](assets/access/free-tier.svg) ![Web](assets/access/web.svg) |
 
-<div align="right"><a href="#contents">Back to top</a></div>
+<p align="right"><a href="#contents">Back to top</a></p>
 
 <a name="self-hosted-ai-solutions"></a>
 <img src="assets/sections/self-hosted-ai-solutions.svg" alt="Self-Hosted AI Solutions" width="100%">
@@ -499,7 +499,7 @@ Complete AI platforms you can run on your own infrastructure.
 | [AnythingLLM](https://github.com/Mintplex-Labs/anything-llm) | All-in-one local RAG and agent desktop and server app | ![Free](assets/access/free.svg) ![Open source](assets/access/open-source.svg) ![Desktop](assets/access/desktop.svg) |
 | [Cherry Studio](https://github.com/CherryHQ/cherry-studio) | Desktop client for many LLM providers and local models | ![Free](assets/access/free.svg) ![Open source](assets/access/open-source.svg) ![Desktop](assets/access/desktop.svg) |
 
-<div align="right"><a href="#contents">Back to top</a></div>
+<p align="right"><a href="#contents">Back to top</a></p>
 
 <a name="ai-apis--platforms"></a>
 <img src="assets/sections/ai-apis--platforms.svg" alt="AI APIs & Platforms" width="100%">
@@ -520,7 +520,7 @@ APIs and cloud platforms for integrating AI into your applications.
 | [OpenRouter](https://openrouter.ai) | Unified API for all major models | Pay-per-use |
 | [Cerebras](https://cerebras.ai) | Fastest inference available | Free tier |
 
-<div align="right"><a href="#contents">Back to top</a></div>
+<p align="right"><a href="#contents">Back to top</a></p>
 
 <a name="ai-browser-extensions"></a>
 <img src="assets/sections/ai-browser-extensions.svg" alt="AI Browser Extensions" width="100%">
@@ -537,7 +537,7 @@ Browser extensions that add AI capabilities.
 | [MaxAI](https://maxai.me) | Use any AI model on any webpage | Chrome |
 | [Harpa AI](https://harpa.ai) | AI web automation agent | Chrome |
 
-<div align="right"><a href="#contents">Back to top</a></div>
+<p align="right"><a href="#contents">Back to top</a></p>
 
 <a name="ai-learning-resources"></a>
 <img src="assets/sections/ai-learning-resources.svg" alt="AI Learning Resources" width="100%">
@@ -556,7 +556,7 @@ Courses, tutorials, and educational content for learning AI.
 | [Generative AI for Beginners](https://github.com/microsoft/generative-ai-for-beginners) | Microsoft's 21-lesson AI course | ![Free](assets/access/free.svg) ![Open source](assets/access/open-source.svg) |
 | [AI Engineering Academy](https://github.com/AI-Engineering-Katas/ai-katas) | Hands-on AI engineering exercises | ![Free](assets/access/free.svg) ![Open source](assets/access/open-source.svg) |
 
-<div align="right"><a href="#contents">Back to top</a></div>
+<p align="right"><a href="#contents">Back to top</a></p>
 
 ---
 
