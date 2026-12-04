@@ -235,7 +235,7 @@ AI tools for writing, editing, content creation, and copywriting.
 | [QuillBot](https://quillbot.com) | AI paraphrasing, summarizing, grammar checker | 💰 🌐 |
 | [Jenni AI](https://jenni.ai) | AI writing for academic papers with citations | 💰 🌐 |
 | [Hemingway Editor](https://hemingwayapp.com) | AI-enhanced readability editing | 💰 🌐 |
-| [HumanPen](https://humanpen.net) | Document rewriter that preserves layout and citations | 💰 🌐 |
+| [HumanPen](https://humanpen.net) | Document rewriter aiming to preserve layout and citations | 💵 🌐 |
 | [Sudowrite](https://sudowrite.com) | AI creative/fiction writing assistant | 💰 🌐 |
 | [ImagineYourBook](https://www.imagineyourbook.com/) | Drafts a full-length book from one brief, with Word and EPUB export | 💰 🌐 |
 | [Lex](https://lex.page) | Minimalist AI-enhanced writing editor | 💰 🌐 |
