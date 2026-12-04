@@ -9,7 +9,7 @@
 Coding, writing, image, video, audio, search, agents, models, infrastructure — all in one place.
 
 [![Awesome](https://awesome.re/badge-flat2.svg)](https://awesome.re)
-![Last Updated](https://img.shields.io/badge/last_updated-October_2026-blue)
+![Last Updated](https://img.shields.io/badge/last_updated-December_2026-blue)
 ![Tools Listed](https://img.shields.io/badge/tools_listed-200+-brightgreen)
 ![PRs Welcome](https://img.shields.io/badge/PRs-welcome-brightgreen.svg)
 
@@ -278,6 +278,7 @@ Note-taking, meeting tools, task management, and workflow enhancement.
 | [Motion](https://usemotion.com) | AI-powered calendar and task scheduler | 💵 🌐 |
 | [NotebookLM](https://notebook.google.com) | Google's AI research tool with source-grounded answers | 🟢 🌐 |
 | [Notion AI](https://www.notion.com) | AI layer across your entire Notion workspace | 💰 🌐 🖥️ |
+| [ORANO](https://oranoai.com) | Turns saved videos and articles into searchable summaries and step-by-step plans | 💰 🌐 |
 | [Orkas](https://github.com/Orkas-AI/Orkas) | Open-source, local-first desktop AI team coordinated by a Commander in one chat. | 🔓 🖥️ |
 | [Otter.ai](https://otter.ai) | AI meeting transcription and summaries | 💰 🌐 |
 | [Reclaim.ai](https://reclaim.ai) | AI calendar optimization | 💰 🌐 |
@@ -310,6 +311,7 @@ Frameworks and tools for building autonomous AI agents.
 | [Google ADK](https://github.com/google/adk-python) | Google's code-first Agent Development Kit | 🟢 🔓 |
 | [Browser Use](https://github.com/browser-use/browser-use) | Let AI agents control and automate the web browser | 🟢 🔓 |
 | [Agno](https://github.com/agno-agi/agno) | Build multi-agent systems with memory, knowledge and tools | 🟢 🔓 |
+| [Agent Barn](https://github.com/aai-labs/agent-barn) | Open-source control plane for AI agents on your own Kubernetes | 🟢 🔓 |
 
 <div align="right"><a href="#contents">Back to top</a></div>
 
@@ -421,7 +423,7 @@ Model Context Protocol servers, clients, and ecosystem tools.
 | [MCP Specification](https://github.com/modelcontextprotocol/modelcontextprotocol) | The official MCP protocol spec (Linux Foundation) | 🟢 🔓 |
 | [MCP Servers](https://github.com/modelcontextprotocol/servers) | Official reference MCP server implementations | 🟢 🔓 |
 | [Awesome MCP Servers](https://github.com/punkpeye/awesome-mcp-servers) | Curated list of MCP servers | 🟢 🔓 |
-| [Emisar](https://emisar.dev/) | Policy-checked infrastructure actions over MCP with approvals and audit logs. | 💰 🌐 |
+| [Emisar](https://emisar.dev/) | Policy-checked infrastructure actions over MCP with approvals and audit logs | 💰 🌐 |
 | [mcp-framework](https://github.com/QuantGeekDev/mcp-framework) | Fast MCP server building framework | 🟢 🔓 |
 | [FastMCP](https://github.com/PrefectHQ/fastmcp) | Python framework for building MCP servers quickly | 🟢 🔓 |
 | [OrkasVideoStudio](https://github.com/Orkas-AI/Orkas-VideoStudio) | Local-first video composition and editing via CLI, MCP and plan.json timelines. | 🔓 ⌨️ |
@@ -431,6 +433,11 @@ Model Context Protocol servers, clients, and ecosystem tools.
 | [Context7](https://github.com/upstash/context7) | MCP server serving up-to-date library docs to coding agents | 🟢 🔓 |
 | [Playwright MCP](https://github.com/microsoft/playwright-mcp) | Browser automation MCP server by Microsoft | 🟢 🔓 |
 | [npmscan](https://github.com/salemalem/npmscan-mcp-plugin) | MCP server + agent skills that check npm packages for malware and known CVEs | 🟢 🔓 |
+| [QuestionPunk MCP](https://www.questionpunk.com/features/mcp-server) | Draft surveys and read response reports and cross-tabs from an MCP client | 💰 🌐 |
+| [agent-qa](https://vostride.com) | MCP test agent with persistent memory that learns from earlier runs | ⌨️ |
+| [Datacircle](https://datacircle.dev) | Benchmarks of go-to-market API providers, with a free keyless MCP server | 🟢 🌐 |
+| [ViralForge](https://github.com/fendouai/ViralForge) | Local video structure analysis and editable project exports via MCP | 🟢 🔓 ⌨️ |
+| [BashCut](https://github.com/dongnguyenvie/BashCut) | Native macOS video editor driven by agents via CLI and MCP | 🟢 🔓 🖥️ ⌨️ |
 
 <div align="right"><a href="#contents">Back to top</a></div>
 
@@ -594,6 +601,10 @@ To add a tool:
 | [Build Your Own AI](https://github.com/OuterSpacee/build-your-own-ai) | 150+ tutorials for building AI projects from scratch |
 | [AI Engineering Handbook](https://github.com/OuterSpacee/ai-engineering-handbook) | Everything you need to build production AI apps |
 | [aimsg](https://github.com/OuterSpacee/aimsg) | AI-powered git commit messages — free with Ollama |
+| [claykit](https://github.com/OuterSpacee/claykit) | Headless 3D modeling for AI agents: one small binary, STL/STEP/GLB export, MCP server |
+| [tinyeda](https://github.com/OuterSpacee/tinyeda) | Circuit script to checked schematic, routed board and Gerbers, for AI agents |
+| [tinyoffice](https://github.com/OuterSpacee/tinyoffice) | Read, create, edit and render Word, Excel and PowerPoint files without an office suite |
+| [mathreel](https://github.com/OuterSpacee/mathreel) | Math explainer animations from a short script: TeX, plots, GIF/MP4 |
 
 <div align="center">
 
