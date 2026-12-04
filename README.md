@@ -1,64 +1,32 @@
 <!--lint disable awesome-heading awesome-github awesome-toc-->
 
+<h1 align="center">
+  <img src="assets/banner.svg" alt="Awesome AI Tools: 280+ curated tools in 22 categories" width="880">
+</h1>
+
 <div align="center">
 
-# Awesome AI Tools
+**A curated list of AI tools for chat, coding, image, video, audio, search, agents and infrastructure.**
 
-**The most comprehensive, curated list of AI tools for every use case.**
+[![Awesome](https://awesome.re/badge-flat2.svg)](https://awesome.re) ![Stars](https://img.shields.io/github/stars/OuterSpacee/awesome-ai-tools?style=flat&color=F5A524&label=stars) ![Last updated](https://img.shields.io/github/last-commit/OuterSpacee/awesome-ai-tools?style=flat&color=8B949E&label=last%20updated) ![Tools listed](https://img.shields.io/badge/tools-280+-F5A524?style=flat)
 
-Coding, writing, image, video, audio, search, agents, models, infrastructure — all in one place.
+**[Browse the categories](#contents)** · **[Suggest a tool](../../issues/new)** · **[Contributing guide](CONTRIBUTING.md)**
 
-[![Awesome](https://awesome.re/badge-flat2.svg)](https://awesome.re)
-![Last Updated](https://img.shields.io/badge/last_updated-December_2026-blue)
-![Tools Listed](https://img.shields.io/badge/tools_listed-200+-brightgreen)
-![PRs Welcome](https://img.shields.io/badge/PRs-welcome-brightgreen.svg)
-
-**[Submit a Tool](../../issues/new)** | **[Contributing Guide](CONTRIBUTING.md)**
-
-If you find this useful, please give it a star. It helps others discover it.
+🟢 Free &nbsp;·&nbsp; 💰 Free tier &nbsp;·&nbsp; 💵 Paid &nbsp;·&nbsp; 🔓 Open source &nbsp;·&nbsp; 🌐 Web &nbsp;·&nbsp; 🖥️ Desktop &nbsp;·&nbsp; ⌨️ CLI
 
 </div>
 
----
-
-## Legend
-
-| Icon | Meaning |
-|------|---------|
-| 🟢 | Completely free |
-| 💰 | Free tier available |
-| 💵 | Paid only |
-| 🔓 | Open source |
-| 🌐 | Web-based |
-| 🖥️ | Desktop app |
-| ⌨️ | CLI / Terminal |
-
----
-
 ## Contents
 
-- [AI Chat & Assistants](#ai-chat--assistants)
-- [AI Coding Tools](#ai-coding-tools)
-- [AI Image Generation](#ai-image-generation)
-- [AI Video Generation](#ai-video-generation)
-- [AI Audio & Music](#ai-audio--music)
-- [AI Writing & Content](#ai-writing--content)
-- [AI Search Engines](#ai-search-engines)
-- [AI Productivity](#ai-productivity)
-- [AI Agent Frameworks](#ai-agent-frameworks)
-- [AI Workflow Automation](#ai-workflow-automation)
-- [Open Source LLMs](#open-source-llms)
-- [Model Serving & Inference](#model-serving--inference)
-- [AI Development Frameworks](#ai-development-frameworks)
-- [RAG & Vector Databases](#rag--vector-databases)
-- [MCP Servers & Tools](#mcp-servers--tools)
-- [AI Design & UI](#ai-design--ui)
-- [AI Data & Analytics](#ai-data--analytics)
-- [AI Security](#ai-security)
-- [Self-Hosted AI Solutions](#self-hosted-ai-solutions)
-- [AI APIs & Platforms](#ai-apis--platforms)
-- [AI Browser Extensions](#ai-browser-extensions)
-- [AI Learning Resources](#ai-learning-resources)
+| Area | Categories |
+|---|---|
+| **Everyday** | [Chat & Assistants](#ai-chat--assistants) `16` · [Search Engines](#ai-search-engines) `11` · [Productivity](#ai-productivity) `16` · [Writing & Content](#ai-writing--content) `13` · [Browser Extensions](#ai-browser-extensions) `7` |
+| **Creative** | [Image Generation](#ai-image-generation) `19` · [Video Generation](#ai-video-generation) `19` · [Audio & Music](#ai-audio--music) `13` · [Design & UI](#ai-design--ui) `11` |
+| **Coding and agents** | [Coding Tools](#ai-coding-tools) `25` · [Agent Frameworks](#ai-agent-frameworks) `19` · [MCP Servers & Tools](#mcp-servers--tools) `18` · [Workflow Automation](#ai-workflow-automation) `9` · [Development Frameworks](#ai-development-frameworks) `12` |
+| **Models and infrastructure** | [Open Source LLMs](#open-source-llms) `13` · [Model Serving & Inference](#model-serving--inference) `10` · [RAG & Vector Databases](#rag--vector-databases) `10` · [Self-Hosted AI Solutions](#self-hosted-ai-solutions) `12` · [APIs & Platforms](#ai-apis--platforms) `11` |
+| **Data, safety, learning** | [Data & Analytics](#ai-data--analytics) `8` · [Security](#ai-security) `6` · [Learning Resources](#ai-learning-resources) `9` |
+
+If the list saves you time, a star helps other people find it.
 
 ---
 
