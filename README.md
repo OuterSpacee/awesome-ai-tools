@@ -95,7 +95,7 @@ AI-powered coding assistants, IDEs, and development tools.
 | [Codegen](https://codegen.com) | Large-scale codebase refactoring agent | ![Free tier](assets/access/free-tier.svg) ![Web](assets/access/web.svg) |
 | [OpenHands](https://github.com/OpenHands/OpenHands) | Open-source autonomous software engineering agent | ![Free](assets/access/free.svg) ![Open source](assets/access/open-source.svg) ![Web](assets/access/web.svg) |
 | [Goose](https://github.com/aaif-goose/goose) | Extensible open-source local AI agent for engineering tasks | ![Free](assets/access/free.svg) ![Open source](assets/access/open-source.svg) ![CLI](assets/access/cli.svg) |
-| [ThreeNative Studio](https://threenative.com/studio/) | Chat with an AI agent to build 3D Three.js games with live preview | ![Web](assets/access/web.svg) |
+| [ThreeNative Studio](https://threenative.com/studio/) | Chat with an AI agent to build 3D Three.js games with live preview | 💵 ![Web](assets/access/web.svg) |
 
 <p align="right"><a href="#contents">Back to top</a></p>
 
