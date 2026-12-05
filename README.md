@@ -421,6 +421,7 @@ Model Context Protocol servers, clients, and ecosystem tools.
 | [Datacircle](https://datacircle.dev) | Benchmarks of go-to-market API providers, with a free keyless MCP server | ![Free](assets/access/free.svg) ![Web](assets/access/web.svg) |
 | [ViralForge](https://github.com/fendouai/ViralForge) | Local video structure analysis and editable project exports via MCP | ![Free](assets/access/free.svg) ![Open source](assets/access/open-source.svg) ![CLI](assets/access/cli.svg) |
 | [BashCut](https://github.com/dongnguyenvie/BashCut) | Native macOS video editor driven by agents via CLI and MCP | ![Free](assets/access/free.svg) ![Open source](assets/access/open-source.svg) ![Desktop](assets/access/desktop.svg) ![CLI](assets/access/cli.svg) |
+| [Sprites](https://www.sprites.ai) | AI marketing agent for ads and SEO with a hosted MCP server | 💵 🌐 |
 
 <p align="right"><a href="#contents">Back to top</a></p>
 
