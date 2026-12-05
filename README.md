@@ -1,14 +1,14 @@
 <!--lint disable awesome-heading awesome-github awesome-toc-->
 
 <h1 align="center">
-  <img src="assets/banner.svg" alt="Awesome AI Tools: 280+ curated tools in 22 categories" width="880">
+  <img src="assets/banner.svg" alt="Awesome AI Tools: 290+ curated tools in 22 categories" width="880">
 </h1>
 
 <div align="center">
 
 **A curated list of AI tools for chat, coding, image, video, audio, search, agents and infrastructure.**
 
-[![Awesome](https://awesome.re/badge-flat2.svg)](https://awesome.re) ![Stars](https://img.shields.io/github/stars/OuterSpacee/awesome-ai-tools?style=flat&color=F5A524&label=stars) ![Last updated](https://img.shields.io/github/last-commit/OuterSpacee/awesome-ai-tools?style=flat&color=8B949E&label=last%20updated) ![Tools listed](https://img.shields.io/badge/tools-280+-F5A524?style=flat)
+[![Awesome](https://awesome.re/badge-flat2.svg)](https://awesome.re) ![Stars](https://img.shields.io/github/stars/OuterSpacee/awesome-ai-tools?style=flat&color=F5A524&label=stars) ![Last updated](https://img.shields.io/github/last-commit/OuterSpacee/awesome-ai-tools?style=flat&color=8B949E&label=last%20updated) ![Tools listed](https://img.shields.io/badge/tools-290+-F5A524?style=flat)
 
 **[Browse the categories](#contents)** · **[Suggest a tool](../../issues/new)** · **[Contributing guide](CONTRIBUTING.md)**
 
@@ -22,7 +22,7 @@
 |---|---|
 | **Everyday** | [Chat & Assistants](#ai-chat--assistants) `16` · [Search Engines](#ai-search-engines) `10` · [Productivity](#ai-productivity) `16` · [Writing & Content](#ai-writing--content) `13` · [Browser Extensions](#ai-browser-extensions) `7` |
 | **Creative** | [Image Generation](#ai-image-generation) `19` · [Video Generation](#ai-video-generation) `20` · [Audio & Music](#ai-audio--music) `13` · [Design & UI](#ai-design--ui) `11` |
-| **Coding and agents** | [Coding Tools](#ai-coding-tools) `25` · [Agent Frameworks](#ai-agent-frameworks) `19` · [MCP Servers & Tools](#mcp-servers--tools) `19` · [Workflow Automation](#ai-workflow-automation) `9` · [Development Frameworks](#ai-development-frameworks) `12` |
+| **Coding and agents** | [Coding Tools](#ai-coding-tools) `26` · [Agent Frameworks](#ai-agent-frameworks) `19` · [MCP Servers & Tools](#mcp-servers--tools) `19` · [Workflow Automation](#ai-workflow-automation) `9` · [Development Frameworks](#ai-development-frameworks) `12` |
 | **Models and infrastructure** | [Open Source LLMs](#open-source-llms) `13` · [Model Serving & Inference](#model-serving--inference) `10` · [RAG & Vector Databases](#rag--vector-databases) `10` · [Self-Hosted AI Solutions](#self-hosted-ai-solutions) `12` · [APIs & Platforms](#ai-apis--platforms) `11` |
 | **Data, safety, learning** | [Data & Analytics](#ai-data--analytics) `9` · [Security](#ai-security) `6` · [Learning Resources](#ai-learning-resources) `9` |
 
@@ -95,7 +95,7 @@ AI-powered coding assistants, IDEs, and development tools.
 | [Codegen](https://codegen.com) | Large-scale codebase refactoring agent | ![Free tier](assets/access/free-tier.svg) ![Web](assets/access/web.svg) |
 | [OpenHands](https://github.com/OpenHands/OpenHands) | Open-source autonomous software engineering agent | ![Free](assets/access/free.svg) ![Open source](assets/access/open-source.svg) ![Web](assets/access/web.svg) |
 | [Goose](https://github.com/aaif-goose/goose) | Extensible open-source local AI agent for engineering tasks | ![Free](assets/access/free.svg) ![Open source](assets/access/open-source.svg) ![CLI](assets/access/cli.svg) |
-| [ThreeNative Studio](https://threenative.com/studio/) | Chat with an AI agent to build 3D Three.js games with live preview | 🌐 |
+| [ThreeNative Studio](https://threenative.com/studio/) | Chat with an AI agent to build 3D Three.js games with live preview | ![Web](assets/access/web.svg) |
 
 <p align="right"><a href="#contents">Back to top</a></p>
 
