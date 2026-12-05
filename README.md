@@ -451,6 +451,7 @@ AI-powered data analysis, visualization, and business intelligence.
 
 | Tool | Description | Access&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; |
 |------|-------------|--------|
+| [Improvado AI Agent](https://improvado.io/products/ai-agent) | Ask questions and compare performance across connected marketing data | 💰 🌐 |
 | [Julius AI](https://julius.ai) | AI data analysis and visualization | ![Free tier](assets/access/free-tier.svg) ![Web](assets/access/web.svg) |
 | [Obviously AI](https://obviously.ai) | No-code ML predictions | ![Free tier](assets/access/free-tier.svg) ![Web](assets/access/web.svg) |
 | [Hex](https://hex.tech) | Collaborative data notebooks with AI | ![Free tier](assets/access/free-tier.svg) ![Web](assets/access/web.svg) |
