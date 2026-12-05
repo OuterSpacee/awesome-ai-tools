@@ -24,7 +24,7 @@
 | **Creative** | [Image Generation](#ai-image-generation) `19` · [Video Generation](#ai-video-generation) `19` · [Audio & Music](#ai-audio--music) `13` · [Design & UI](#ai-design--ui) `11` |
 | **Coding and agents** | [Coding Tools](#ai-coding-tools) `25` · [Agent Frameworks](#ai-agent-frameworks) `19` · [MCP Servers & Tools](#mcp-servers--tools) `18` · [Workflow Automation](#ai-workflow-automation) `9` · [Development Frameworks](#ai-development-frameworks) `12` |
 | **Models and infrastructure** | [Open Source LLMs](#open-source-llms) `13` · [Model Serving & Inference](#model-serving--inference) `10` · [RAG & Vector Databases](#rag--vector-databases) `10` · [Self-Hosted AI Solutions](#self-hosted-ai-solutions) `12` · [APIs & Platforms](#ai-apis--platforms) `11` |
-| **Data, safety, learning** | [Data & Analytics](#ai-data--analytics) `8` · [Security](#ai-security) `6` · [Learning Resources](#ai-learning-resources) `9` |
+| **Data, safety, learning** | [Data & Analytics](#ai-data--analytics) `9` · [Security](#ai-security) `6` · [Learning Resources](#ai-learning-resources) `9` |
 
 If the list saves you time, a star helps other people find it.
 
@@ -451,7 +451,7 @@ AI-powered data analysis, visualization, and business intelligence.
 
 | Tool | Description | Access&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; |
 |------|-------------|--------|
-| [Improvado AI Agent](https://improvado.io/products/ai-agent) | Ask questions and compare performance across connected marketing data | 💰 🌐 |
+| [Improvado AI Agent](https://improvado.io/products/ai-agent) | Ask questions and compare performance across connected marketing data | ![Free tier](assets/access/free-tier.svg) ![Web](assets/access/web.svg) |
 | [Julius AI](https://julius.ai) | AI data analysis and visualization | ![Free tier](assets/access/free-tier.svg) ![Web](assets/access/web.svg) |
 | [Obviously AI](https://obviously.ai) | No-code ML predictions | ![Free tier](assets/access/free-tier.svg) ![Web](assets/access/web.svg) |
 | [Hex](https://hex.tech) | Collaborative data notebooks with AI | ![Free tier](assets/access/free-tier.svg) ![Web](assets/access/web.svg) |
