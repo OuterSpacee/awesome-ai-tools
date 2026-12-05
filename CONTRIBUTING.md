@@ -35,7 +35,7 @@ A tool should meet these criteria:
 
 Write the access marks as the emoji below. They are shorthand: `python scripts/build.py` turns them into the
 drawn icons, redraws the section banners and refreshes every tool count. You don't have to run it yourself;
-it is run after a pull request is merged.
+it runs automatically after a pull request is merged.
 
 | Write | Shown as | When to use |
 |-------|----------|-------------|
