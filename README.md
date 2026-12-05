@@ -20,7 +20,7 @@
 
 | Area | Categories |
 |---|---|
-| **Everyday** | [Chat & Assistants](#ai-chat--assistants) `16` · [Search Engines](#ai-search-engines) `11` · [Productivity](#ai-productivity) `16` · [Writing & Content](#ai-writing--content) `13` · [Browser Extensions](#ai-browser-extensions) `7` |
+| **Everyday** | [Chat & Assistants](#ai-chat--assistants) `16` · [Search Engines](#ai-search-engines) `10` · [Productivity](#ai-productivity) `16` · [Writing & Content](#ai-writing--content) `13` · [Browser Extensions](#ai-browser-extensions) `7` |
 | **Creative** | [Image Generation](#ai-image-generation) `19` · [Video Generation](#ai-video-generation) `19` · [Audio & Music](#ai-audio--music) `13` · [Design & UI](#ai-design--ui) `11` |
 | **Coding and agents** | [Coding Tools](#ai-coding-tools) `25` · [Agent Frameworks](#ai-agent-frameworks) `19` · [MCP Servers & Tools](#mcp-servers--tools) `18` · [Workflow Automation](#ai-workflow-automation) `9` · [Development Frameworks](#ai-development-frameworks) `12` |
 | **Models and infrastructure** | [Open Source LLMs](#open-source-llms) `13` · [Model Serving & Inference](#model-serving--inference) `10` · [RAG & Vector Databases](#rag--vector-databases) `10` · [Self-Hosted AI Solutions](#self-hosted-ai-solutions) `12` · [APIs & Platforms](#ai-apis--platforms) `11` |
@@ -68,7 +68,7 @@ AI-powered coding assistants, IDEs, and development tools.
 | [Claude Code](https://claude.ai/code) | Terminal-native agentic coding with Claude | ![Free tier](assets/access/free-tier.svg) ![CLI](assets/access/cli.svg) ![Desktop](assets/access/desktop.svg) |
 | [Cursor](https://cursor.com) | AI-native IDE (VS Code fork) with full codebase understanding | ![Free tier](assets/access/free-tier.svg) ![Desktop](assets/access/desktop.svg) |
 | [GitHub Copilot](https://github.com/features/copilot) | Most widely adopted AI coding assistant (15M+ devs) | ![Free tier](assets/access/free-tier.svg) ![Desktop](assets/access/desktop.svg) |
-| [Windsurf](https://windsurf.com) | AI IDE with autonomous multi-step coding agents | ![Free tier](assets/access/free-tier.svg) ![Desktop](assets/access/desktop.svg) |
+| [Devin Desktop](https://devin.ai/desktop) | AI IDE with multi-step coding agents (formerly Windsurf) | ![Free tier](assets/access/free-tier.svg) ![Desktop](assets/access/desktop.svg) |
 | [Cline](https://github.com/cline/cline) | Open-source VS Code extension with BYOK | ![Free](assets/access/free.svg) ![Open source](assets/access/open-source.svg) ![Desktop](assets/access/desktop.svg) |
 | [Continue](https://github.com/continuedev/continue) | Open-source AI code assistant for any IDE | ![Free](assets/access/free.svg) ![Open source](assets/access/open-source.svg) ![Desktop](assets/access/desktop.svg) |
 | [Aider](https://github.com/Aider-AI/aider) | AI pair programming in your terminal | ![Free](assets/access/free.svg) ![Open source](assets/access/open-source.svg) ![CLI](assets/access/cli.svg) |
@@ -229,7 +229,6 @@ AI-powered search engines and research tools.
 | [Brave AI Search](https://search.brave.com) | Privacy-focused AI search | ![Free](assets/access/free.svg) ![Web](assets/access/web.svg) |
 | [Exa](https://exa.ai) | AI-native search API for developers | ![Free tier](assets/access/free-tier.svg) ![Web](assets/access/web.svg) |
 | [Tavily](https://tavily.com) | Search API built specifically for AI agents | ![Free tier](assets/access/free-tier.svg) ![Web](assets/access/web.svg) |
-| [Phind](https://phind.com) | AI search engine for developers | ![Free tier](assets/access/free-tier.svg) ![Web](assets/access/web.svg) |
 | [Elicit](https://elicit.com) | AI research assistant for academic papers | ![Free tier](assets/access/free-tier.svg) ![Web](assets/access/web.svg) |
 | [IdeaHunter](https://ideahunter.today) | Startup idea research and validation for founders | ![Free tier](assets/access/free-tier.svg) ![Web](assets/access/web.svg) |
 | [Consensus](https://consensus.app) | AI search through scientific papers | ![Free tier](assets/access/free-tier.svg) ![Web](assets/access/web.svg) |
