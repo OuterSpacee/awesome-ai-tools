@@ -26,6 +26,20 @@ Which category does this tool belong to?
 - [ ] Desktop app
 - [ ] CLI tool
 
+## Does it meet the criteria?
+
+Read "Criteria for Inclusion" in [CONTRIBUTING.md](../blob/main/CONTRIBUTING.md) first. A suggestion without these answers is closed.
+
+**Pricing page:**
+
+**Public since** (date of the first release or launch, with a link; at least 30 days ago):
+
+**A signal that it is real** (one of: 50 GitHub stars or 1,000 downloads a month; an independent write-up, with link; or how to try it for free):
+
+**Who is behind it** (company or maintainer, and how to contact them):
+
+**Your connection to the tool** (maker, employee, user, none):
+
 ## Why should this tool be included?
 
-Briefly explain what makes this tool useful and why it deserves to be on the list.
+Briefly explain what the tool does for a reader of this list.
