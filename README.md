@@ -558,6 +558,7 @@ Courses, tutorials, and educational content for learning AI.
 | [LLM Course](https://github.com/mlabonne/llm-course) | Complete guide to LLMs with roadmap | ![Free](assets/access/free.svg) ![Open source](assets/access/open-source.svg) |
 | [Generative AI for Beginners](https://github.com/microsoft/generative-ai-for-beginners) | Microsoft's 21-lesson AI course | ![Free](assets/access/free.svg) ![Open source](assets/access/open-source.svg) |
 | [AI Engineering Academy](https://github.com/AI-Engineering-Katas/ai-katas) | Hands-on AI engineering exercises | ![Free](assets/access/free.svg) ![Open source](assets/access/open-source.svg) |
+| [Free LLM API Hub](https://github.com/pacocartones/free-llm-api-hub) | Dated, sourced dataset of free LLM API tiers and trial credits | 🟢 🔓 🌐 |
 
 <p align="right"><a href="#contents">Back to top</a></p>
 
