@@ -39,6 +39,7 @@ General-purpose AI chat interfaces and personal assistants.
 |------|-------------|--------|
 | [ChatGPT](https://chatgpt.com) | OpenAI's conversational AI with GPT-5 | ![Free tier](assets/access/free-tier.svg) ![Web](assets/access/web.svg) ![Desktop](assets/access/desktop.svg) |
 | [Claude](https://claude.ai) | Anthropic's AI assistant, strong at reasoning and code | ![Free tier](assets/access/free-tier.svg) ![Web](assets/access/web.svg) ![Desktop](assets/access/desktop.svg) |
+| [Gab AI](https://gab.ai/) | AI workspace with Arya, model choice, Work agents and creative tools | 💰 🌐 🖥️ |
 | [Gemini](https://gemini.google.com) | Google's multimodal AI with deep Google integration | ![Free tier](assets/access/free-tier.svg) ![Web](assets/access/web.svg) |
 | [Microsoft Copilot](https://copilot.microsoft.com) | AI assistant integrated into Microsoft ecosystem | ![Free tier](assets/access/free-tier.svg) ![Web](assets/access/web.svg) |
 | [Qwen Chat](https://chat.qwen.ai) | Alibaba's multilingual AI assistant (119 languages) | ![Free tier](assets/access/free-tier.svg) ![Web](assets/access/web.svg) |
