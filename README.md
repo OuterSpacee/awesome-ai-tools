@@ -413,6 +413,7 @@ Model Context Protocol servers, clients, and ecosystem tools.
 | [OrkasVideoStudio](https://github.com/Orkas-AI/Orkas-VideoStudio) | Local-first video composition and editing via CLI, MCP and plan.json timelines. | ![Open source](assets/access/open-source.svg) ![CLI](assets/access/cli.svg) |
 | [Smithery](https://smithery.ai) | MCP server registry and discovery | ![Free tier](assets/access/free-tier.svg) ![Web](assets/access/web.svg) |
 | [Serpel](https://serpel.app) | SEO infrastructure for rankings, audits, keywords, and AI visibility | ![Free tier](assets/access/free-tier.svg) ![Web](assets/access/web.svg) |
+| [Google AI Overview MCP (AlphaOSINT)](https://alphaosint.com/mcp/google-ai-overview/) | Google AI Overview text and cited sources for any query, via hosted MCP or API | ![Free tier](assets/access/free-tier.svg) ![Web](assets/access/web.svg) |
 | [Supergateway](https://github.com/supercorp-ai/supergateway) | Run MCP servers over HTTP/SSE | ![Free](assets/access/free.svg) ![Open source](assets/access/open-source.svg) |
 | [Context7](https://github.com/upstash/context7) | MCP server serving up-to-date library docs to coding agents | ![Free](assets/access/free.svg) ![Open source](assets/access/open-source.svg) |
 | [Playwright MCP](https://github.com/microsoft/playwright-mcp) | Browser automation MCP server by Microsoft | ![Free](assets/access/free.svg) ![Open source](assets/access/open-source.svg) |
