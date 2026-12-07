@@ -22,7 +22,7 @@
 |---|---|
 | **Everyday** | [Chat & Assistants](#ai-chat--assistants) `16` · [Search Engines](#ai-search-engines) `10` · [Productivity](#ai-productivity) `16` · [Writing & Content](#ai-writing--content) `13` · [Browser Extensions](#ai-browser-extensions) `7` |
 | **Creative** | [Image Generation](#ai-image-generation) `19` · [Video Generation](#ai-video-generation) `20` · [Audio & Music](#ai-audio--music) `13` · [Design & UI](#ai-design--ui) `11` |
-| **Coding and agents** | [Coding Tools](#ai-coding-tools) `26` · [Agent Frameworks](#ai-agent-frameworks) `19` · [MCP Servers & Tools](#mcp-servers--tools) `19` · [Workflow Automation](#ai-workflow-automation) `9` · [Development Frameworks](#ai-development-frameworks) `12` |
+| **Coding and agents** | [Coding Tools](#ai-coding-tools) `26` · [Agent Frameworks](#ai-agent-frameworks) `19` · [MCP Servers & Tools](#mcp-servers--tools) `20` · [Workflow Automation](#ai-workflow-automation) `9` · [Development Frameworks](#ai-development-frameworks) `12` |
 | **Models and infrastructure** | [Open Source LLMs](#open-source-llms) `13` · [Model Serving & Inference](#model-serving--inference) `10` · [RAG & Vector Databases](#rag--vector-databases) `10` · [Self-Hosted AI Solutions](#self-hosted-ai-solutions) `12` · [APIs & Platforms](#ai-apis--platforms) `11` |
 | **Data, safety, learning** | [Data & Analytics](#ai-data--analytics) `9` · [Security](#ai-security) `6` · [Learning Resources](#ai-learning-resources) `9` |
 
@@ -423,6 +423,7 @@ Model Context Protocol servers, clients, and ecosystem tools.
 | [ViralForge](https://github.com/fendouai/ViralForge) | Local video structure analysis and editable project exports via MCP | ![Free](assets/access/free.svg) ![Open source](assets/access/open-source.svg) ![CLI](assets/access/cli.svg) |
 | [BashCut](https://github.com/dongnguyenvie/BashCut) | Native macOS video editor driven by agents via CLI and MCP | ![Free](assets/access/free.svg) ![Open source](assets/access/open-source.svg) ![Desktop](assets/access/desktop.svg) ![CLI](assets/access/cli.svg) |
 | [Sprites](https://www.sprites.ai) | AI marketing agent for ads and SEO with a hosted MCP server | ![Paid](assets/access/paid.svg) ![Web](assets/access/web.svg) |
+| [OursMeme MCP](https://github.com/muranwirebaugh-cmyk/ours-mcp) | Hosted remote MCP servers for gasless 0-Fee and 0.02% Low-Fee BTC, ETH, and 24/7 Gold perpetuals on BNB Chain | ![Free](assets/access/free.svg) ![Open source](assets/access/open-source.svg) ![Web](assets/access/web.svg) |
 
 <p align="right"><a href="#contents">Back to top</a></p>
 
