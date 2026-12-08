@@ -157,6 +157,7 @@ Text-to-video, image-to-video, and AI video editing tools.
 | [HeyGen](https://www.heygen.com) | AI avatar videos and video translation | ![Free tier](assets/access/free-tier.svg) ![Web](assets/access/web.svg) |
 | [Synthesia](https://www.synthesia.io) | AI presenter videos for training and marketing | ![Free tier](assets/access/free-tier.svg) ![Web](assets/access/web.svg) |
 | [iArt](https://www.iart.ai/) | Motion graphics from prompts, refined via chat edits and exported as video | ![Free tier](assets/access/free-tier.svg) ![Web](assets/access/web.svg) |
+| [AlphaDrama](https://www.getalphadrama.com) | AI studio that turns stories/scripts into vertical 9:16 short dramas with the same locked characters across episodes; one-click Autopilot; 9 native languages; Seedance 2.5 30s $2.50-$3.33, plans from $19/mo (checked Dec 2026) | ![Paid](assets/access/paid.svg) ![Web](assets/access/web.svg) |
 
 ### Open Source / Self-Hosted
 
