@@ -215,6 +215,7 @@ AI tools for writing, editing, content creation, and copywriting.
 | [Sudowrite](https://sudowrite.com) | AI creative/fiction writing assistant | ![Free tier](assets/access/free-tier.svg) ![Web](assets/access/web.svg) |
 | [ImagineYourBook](https://www.imagineyourbook.com/) | Drafts a full-length book from one brief, with Word and EPUB export | ![Free tier](assets/access/free-tier.svg) ![Web](assets/access/web.svg) |
 | [Lex](https://lex.page) | Minimalist AI-enhanced writing editor | ![Free tier](assets/access/free-tier.svg) ![Web](assets/access/web.svg) |
+| [DropSlop](https://dropslop.ai/) | AI-writing checker: marks the sentences and phrases that read as AI-written | 💰 🌐 |
 
 <p align="right"><a href="#contents">Back to top</a></p>
 
