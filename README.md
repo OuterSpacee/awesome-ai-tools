@@ -202,6 +202,7 @@ AI tools for writing, editing, content creation, and copywriting.
 
 | Tool | Description | Access&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; |
 |------|-------------|--------|
+| [Akii: SEO & AI Search Optimizer](https://github.com/akii-technologies-ltd/akii-seo-ai-search-optimizer) | Claude Code plugin for SEO audits, content planning, and JSON-LD | 🟢 ⌨️ 🔓 |
 | [Grammarly](https://grammarly.com) | AI writing assistant with grammar and style checks | ![Free tier](assets/access/free-tier.svg) ![Web](assets/access/web.svg) ![Desktop](assets/access/desktop.svg) |
 | [ResumeAI](https://withresumeai.com/) | AI resume builder + free ATS checker | ![Free tier](assets/access/free-tier.svg) ![Web](assets/access/web.svg) |
 | [Jasper](https://jasper.ai) | Enterprise AI content platform | ![Paid](assets/access/paid.svg) ![Web](assets/access/web.svg) |
