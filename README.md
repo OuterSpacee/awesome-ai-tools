@@ -121,6 +121,7 @@ Tools for creating images from text, editing photos, and generating art.
 | [Flux](https://flux.dev) | High-quality open-weight image model by Black Forest Labs | ![Free tier](assets/access/free-tier.svg) ![Web](assets/access/web.svg) |
 | [Recraft](https://www.recraft.ai) | Design-focused image generation with vector (SVG) output | ![Free tier](assets/access/free-tier.svg) ![Web](assets/access/web.svg) |
 | [EmptyRoom AI](https://emptyroomai.com) | AI virtual staging for real estate listing photos | ![Free tier](assets/access/free-tier.svg) ![Web](assets/access/web.svg) |
+| [FrameSprite](https://www.framesprite.com/) | AI 2D game sprite sheet and animation generator from text or static images | 💰 🌐 |
 
 ### Open Source / Self-Hosted
 
