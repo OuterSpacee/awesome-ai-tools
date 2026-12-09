@@ -539,6 +539,7 @@ Browser extensions that add AI capabilities.
 | [Glasp](https://glasp.co) | AI-powered web highlighter and notes | Chrome |
 | [MaxAI](https://maxai.me) | Use any AI model on any webpage | Chrome |
 | [Harpa AI](https://harpa.ai) | AI web automation agent | Chrome |
+| [Claudbar](https://claudbar.com) | AI sidebar with chat, agent and voice for any page | Chrome, Firefox |
 
 <p align="right"><a href="#contents">Back to top</a></p>
 
