@@ -157,6 +157,7 @@ Text-to-video, image-to-video, and AI video editing tools.
 | [HeyGen](https://www.heygen.com) | AI avatar videos and video translation | ![Free tier](assets/access/free-tier.svg) ![Web](assets/access/web.svg) |
 | [Synthesia](https://www.synthesia.io) | AI presenter videos for training and marketing | ![Free tier](assets/access/free-tier.svg) ![Web](assets/access/web.svg) |
 | [iArt](https://www.iart.ai/) | Motion graphics from prompts, refined via chat edits and exported as video | ![Free tier](assets/access/free-tier.svg) ![Web](assets/access/web.svg) |
+| [Vidmoat](https://www.vidmoat.com/) | Hosted AI video editor with an agent built in: describe the edit in chat and it builds it on a real, editable timeline you can review and adjust by hand | ![Free tier](assets/access/free-tier.svg) ![Web](assets/access/web.svg) |
 
 ### Open Source / Self-Hosted
 
