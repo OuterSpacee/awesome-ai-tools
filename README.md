@@ -157,6 +157,7 @@ Text-to-video, image-to-video, and AI video editing tools.
 | [HeyGen](https://www.heygen.com) | AI avatar videos and video translation | ![Free tier](assets/access/free-tier.svg) ![Web](assets/access/web.svg) |
 | [Synthesia](https://www.synthesia.io) | AI presenter videos for training and marketing | ![Free tier](assets/access/free-tier.svg) ![Web](assets/access/web.svg) |
 | [iArt](https://www.iart.ai/) | Motion graphics from prompts, refined via chat edits and exported as video | ![Free tier](assets/access/free-tier.svg) ![Web](assets/access/web.svg) |
+| [BeatMV](https://beatmv.ai) | AI music video generator that turns a song into a beat-synced music video | 💰 🌐 |
 
 ### Open Source / Self-Hosted
 
@@ -182,6 +183,7 @@ Voice generation, music creation, audio editing, and speech-to-text tools.
 | [ElevenLabs](https://elevenlabs.io) | Industry-leading voice synthesis and cloning | ![Free tier](assets/access/free-tier.svg) ![Web](assets/access/web.svg) |
 | [Suno](https://suno.com) | Full song generation from text prompts | ![Free tier](assets/access/free-tier.svg) ![Web](assets/access/web.svg) |
 | [Udio](https://udio.com) | High-quality AI music generation | ![Free tier](assets/access/free-tier.svg) ![Web](assets/access/web.svg) |
+| [BeatMusic](https://beatmusic.ai) | AI music generator that turns a text idea or lyrics into royalty-free songs | 💰 🌐 |
 | [LALAL.AI](https://lalal.ai) | AI stem separation (vocals, drums, bass, etc.) | ![Free tier](assets/access/free-tier.svg) ![Web](assets/access/web.svg) |
 | [Adobe Podcast](https://podcast.adobe.com) | AI-powered audio enhancement | ![Free tier](assets/access/free-tier.svg) ![Web](assets/access/web.svg) |
 | [Whisper](https://github.com/openai/whisper) | OpenAI's open-source speech recognition | ![Free](assets/access/free.svg) ![Open source](assets/access/open-source.svg) |
@@ -209,6 +211,7 @@ AI tools for writing, editing, content creation, and copywriting.
 | [Writesonic](https://writesonic.com) | AI content writing with SEO features | ![Free tier](assets/access/free-tier.svg) ![Web](assets/access/web.svg) |
 | [Rytr](https://rytr.me) | Lightweight AI writing for short-form content | ![Free tier](assets/access/free-tier.svg) ![Web](assets/access/web.svg) |
 | [QuillBot](https://quillbot.com) | AI paraphrasing, summarizing, grammar checker | ![Free tier](assets/access/free-tier.svg) ![Web](assets/access/web.svg) |
+| [GuruTrans](https://gurutrans.app) | AI translation and text tools: translate languages, rewrite in old styles, Morse | 💰 🌐 |
 | [Jenni AI](https://jenni.ai) | AI writing for academic papers with citations | ![Free tier](assets/access/free-tier.svg) ![Web](assets/access/web.svg) |
 | [Hemingway Editor](https://hemingwayapp.com) | AI-enhanced readability editing | ![Free tier](assets/access/free-tier.svg) ![Web](assets/access/web.svg) |
 | [HumanPen](https://humanpen.net) | Document rewriter aiming to preserve layout and citations | ![Paid](assets/access/paid.svg) ![Web](assets/access/web.svg) |
