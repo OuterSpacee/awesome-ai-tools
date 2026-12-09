@@ -477,6 +477,7 @@ AI-powered security tools and AI security testing.
 | [LLM Guard](https://github.com/protectai/llm-guard) | Security toolkit for LLM interactions | ![Free](assets/access/free.svg) ![Open source](assets/access/open-source.svg) |
 | [Guardrails AI](https://github.com/guardrails-ai/guardrails) | Input/output validation for LLMs | ![Free](assets/access/free.svg) ![Open source](assets/access/open-source.svg) |
 | [NeMo Guardrails](https://github.com/NVIDIA-NeMo/Guardrails) | NVIDIA's toolkit for safe LLM apps | ![Free](assets/access/free.svg) ![Open source](assets/access/open-source.svg) |
+| [Ironheights](https://github.com/Frank-Masciopinto/ironheights) | Rule-based pre-install scanner for AI agent skills and MCP tools (CLI + MCP) | 🟢 🔓 ⌨️ |
 | [Lakera Guard](https://lakera.ai) | Real-time AI content security | ![Free tier](assets/access/free-tier.svg) ![Web](assets/access/web.svg) |
 | [Snyk](https://snyk.io) | AI-powered code security scanning | ![Free tier](assets/access/free-tier.svg) ![Web](assets/access/web.svg) |
 
