@@ -247,6 +247,7 @@ Note-taking, meeting tools, task management, and workflow enhancement.
 |------|-------------|--------|
 | [Beautiful.ai](https://beautiful.ai) | AI presentation design | ![Free tier](assets/access/free-tier.svg) ![Web](assets/access/web.svg) |
 | [Codex Quota Overlay](https://github.com/cpys/codex-quota-overlay) | Open-source Windows desktop companion for tracking Codex quota and reset times | ![Free](assets/access/free.svg) ![Open source](assets/access/open-source.svg) ![Desktop](assets/access/desktop.svg) |
+| [echo99](https://www.echo99.app/) | AI call recorder and note taker that transcribes and summarizes calls on Mac | 🟢 🖥️ |
 | [Fireflies.ai](https://fireflies.ai) | AI notetaker for meetings | ![Free tier](assets/access/free-tier.svg) ![Web](assets/access/web.svg) |
 | [Gamma](https://gamma.app) | AI-powered presentations and documents | ![Free tier](assets/access/free-tier.svg) ![Web](assets/access/web.svg) |
 | [Granola](https://granola.ai) | AI-enhanced meeting notes | ![Free tier](assets/access/free-tier.svg) ![Desktop](assets/access/desktop.svg) |
