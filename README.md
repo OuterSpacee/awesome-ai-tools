@@ -96,6 +96,7 @@ AI-powered coding assistants, IDEs, and development tools.
 | [OpenHands](https://github.com/OpenHands/OpenHands) | Open-source autonomous software engineering agent | ![Free](assets/access/free.svg) ![Open source](assets/access/open-source.svg) ![Web](assets/access/web.svg) |
 | [Goose](https://github.com/aaif-goose/goose) | Extensible open-source local AI agent for engineering tasks | ![Free](assets/access/free.svg) ![Open source](assets/access/open-source.svg) ![CLI](assets/access/cli.svg) |
 | [ThreeNative Studio](https://threenative.com/studio/) | Chat with an AI agent to build 3D Three.js games with live preview | ![Paid](assets/access/paid.svg) ![Web](assets/access/web.svg) |
+| [Greta.sh](https://greta.sh) | Build and deploy full-stack web apps with accounts and a database from prompts | 💰 🌐 |
 
 <p align="right"><a href="#contents">Back to top</a></p>
 
