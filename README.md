@@ -157,6 +157,7 @@ Text-to-video, image-to-video, and AI video editing tools.
 | [HeyGen](https://www.heygen.com) | AI avatar videos and video translation | ![Free tier](assets/access/free-tier.svg) ![Web](assets/access/web.svg) |
 | [Synthesia](https://www.synthesia.io) | AI presenter videos for training and marketing | ![Free tier](assets/access/free-tier.svg) ![Web](assets/access/web.svg) |
 | [iArt](https://www.iart.ai/) | Motion graphics from prompts, refined via chat edits and exported as video | ![Free tier](assets/access/free-tier.svg) ![Web](assets/access/web.svg) |
+| [Wizmade](https://wizmade.si/) | Multi-model AI video, image, and audio studio; 60 free credits, from 12 USD/mo | ![Free tier](assets/access/free-tier.svg) ![Web](assets/access/web.svg) |
 
 ### Open Source / Self-Hosted
 
