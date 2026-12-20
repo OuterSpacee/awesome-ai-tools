@@ -132,6 +132,7 @@ Tools for creating images from text, editing photos, and generating art.
 | [Fooocus](https://github.com/lllyasviel/Fooocus) | Simplified Stable Diffusion, Midjourney-like interface | ![Free](assets/access/free.svg) ![Open source](assets/access/open-source.svg) ![Desktop](assets/access/desktop.svg) |
 | [InvokeAI](https://github.com/invoke-ai/InvokeAI) | Professional creative AI toolkit | ![Free](assets/access/free.svg) ![Open source](assets/access/open-source.svg) ![Desktop](assets/access/desktop.svg) |
 | [Draw Things](https://drawthings.ai) | AI image generation on Apple Silicon | ![Free](assets/access/free.svg) ![Desktop](assets/access/desktop.svg) |
+| [Nexior](https://github.com/AceDataCloud/Nexior) | Self-hostable image workspace using an Ace Data Cloud API key | ![Paid](assets/access/paid.svg) ![Open source](assets/access/open-source.svg) ![Web](assets/access/web.svg) |
 
 <p align="right"><a href="#contents">Back to top</a></p>
 
