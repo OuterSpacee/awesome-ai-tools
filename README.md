@@ -374,6 +374,7 @@ Libraries and frameworks for building AI/ML applications.
 | [PEFT](https://github.com/huggingface/peft) | Parameter-efficient fine-tuning methods | ![Free](assets/access/free.svg) ![Open source](assets/access/open-source.svg) |
 | [Vercel AI SDK](https://github.com/vercel/ai) | TypeScript toolkit for building AI apps and agents | ![Free](assets/access/free.svg) ![Open source](assets/access/open-source.svg) |
 | [Langfuse](https://github.com/langfuse/langfuse) | Open-source LLM observability, evals and prompt management | ![Free](assets/access/free.svg) ![Open source](assets/access/open-source.svg) ![Web](assets/access/web.svg) |
+| [Agnost AI](https://agnost.ai) | Evals for production AI agents, built from real conversations and OTel traces | 💰 🌐 |
 
 <p align="right"><a href="#contents">Back to top</a></p>
 
