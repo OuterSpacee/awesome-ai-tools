@@ -113,6 +113,7 @@ Tools for creating images from text, editing photos, and generating art.
 | [Adobe Firefly](https://firefly.adobe.com) | Commercial-safe AI image generation | ![Free tier](assets/access/free-tier.svg) ![Web](assets/access/web.svg) |
 | [Ideogram](https://ideogram.ai) | AI art with excellent text rendering | ![Free tier](assets/access/free-tier.svg) ![Web](assets/access/web.svg) |
 | [Leonardo AI](https://leonardo.ai) | Generous free tier image generation | ![Free tier](assets/access/free-tier.svg) ![Web](assets/access/web.svg) |
+| [MartLLM](https://martllm.com/docs/mcp) | Product page to JSON, then product shots and ad video over MCP; 340+ models | ![Paid](assets/access/paid.svg) ![Web](assets/access/web.svg) |
 | [Microsoft Designer](https://designer.microsoft.com) | AI image generation with templates | ![Free tier](assets/access/free-tier.svg) ![Web](assets/access/web.svg) |
 | [MyPhotoAI](https://myphotoai.io/) | Turn your selfies into AI headshots and portraits. | ![Paid](assets/access/paid.svg) ![Web](assets/access/web.svg) |
 | [Playground](https://playground.com) | Mixed image generation and editing | ![Free tier](assets/access/free-tier.svg) ![Web](assets/access/web.svg) |
