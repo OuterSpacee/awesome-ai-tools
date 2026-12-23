@@ -352,6 +352,7 @@ Tools for running and serving AI models locally or in production.
 | [Candle](https://github.com/huggingface/candle) | Minimalist ML framework in Rust | ![Free](assets/access/free.svg) ![Open source](assets/access/open-source.svg) |
 | [TensorRT-LLM](https://github.com/NVIDIA/TensorRT-LLM) | NVIDIA's optimized LLM inference | ![Free](assets/access/free.svg) ![Open source](assets/access/open-source.svg) |
 | [Text Generation Inference](https://github.com/huggingface/text-generation-inference) | Hugging Face's production inference server | ![Free](assets/access/free.svg) ![Open source](assets/access/open-source.svg) |
+| [AX Engine SGLang](https://github.com/defai-digital/ax-engine-sglang) | CUDA add-on for SGLang with recurrent-state replay after DFlash2 verification | 🟢 🔓 ⌨️ |
 
 <p align="right"><a href="#contents">Back to top</a></p>
 
