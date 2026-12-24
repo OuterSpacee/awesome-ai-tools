@@ -20,7 +20,7 @@
 
 | Area | Categories |
 |---|---|
-| **Everyday** | [Chat & Assistants](#ai-chat--assistants) `16` · [Search Engines](#ai-search-engines) `11` · [Productivity](#ai-productivity) `16` · [Writing & Content](#ai-writing--content) `13` · [Browser Extensions](#ai-browser-extensions) `7` |
+| **Everyday** | [Chat & Assistants](#ai-chat--assistants) `16` · [Search Engines](#ai-search-engines) `11` · [Productivity](#ai-productivity) `16` · [Writing & Content](#ai-writing--content) `14` · [Browser Extensions](#ai-browser-extensions) `7` |
 | **Creative** | [Image Generation](#ai-image-generation) `19` · [Video Generation](#ai-video-generation) `20` · [Audio & Music](#ai-audio--music) `13` · [Design & UI](#ai-design--ui) `11` |
 | **Coding and agents** | [Coding Tools](#ai-coding-tools) `27` · [Agent Frameworks](#ai-agent-frameworks) `19` · [MCP Servers & Tools](#mcp-servers--tools) `19` · [Workflow Automation](#ai-workflow-automation) `9` · [Development Frameworks](#ai-development-frameworks) `13` |
 | **Models and infrastructure** | [Open Source LLMs](#open-source-llms) `13` · [Model Serving & Inference](#model-serving--inference) `10` · [RAG & Vector Databases](#rag--vector-databases) `10` · [Self-Hosted AI Solutions](#self-hosted-ai-solutions) `12` · [APIs & Platforms](#ai-apis--platforms) `11` |
@@ -203,7 +203,7 @@ AI tools for writing, editing, content creation, and copywriting.
 
 | Tool | Description | Access&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; |
 |------|-------------|--------|
-| [Akii: SEO & AI Search Optimizer](https://github.com/akii-technologies-ltd/akii-seo-ai-search-optimizer) | Claude Code plugin for SEO audits, content planning, and JSON-LD | 🟢 ⌨️ 🔓 |
+| [Akii: SEO & AI Search Optimizer](https://github.com/akii-technologies-ltd/akii-seo-ai-search-optimizer) | Claude Code plugin for SEO audits, content planning, and JSON-LD | ![Free](assets/access/free.svg) ![CLI](assets/access/cli.svg) ![Open source](assets/access/open-source.svg) |
 | [Grammarly](https://grammarly.com) | AI writing assistant with grammar and style checks | ![Free tier](assets/access/free-tier.svg) ![Web](assets/access/web.svg) ![Desktop](assets/access/desktop.svg) |
 | [ResumeAI](https://withresumeai.com/) | AI resume builder + free ATS checker | ![Free tier](assets/access/free-tier.svg) ![Web](assets/access/web.svg) |
 | [Jasper](https://jasper.ai) | Enterprise AI content platform | ![Paid](assets/access/paid.svg) ![Web](assets/access/web.svg) |
