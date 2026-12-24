@@ -53,7 +53,7 @@ General-purpose AI chat interfaces and personal assistants.
 | [You.com](https://you.com) | Conversational AI search with Smart/Genius/Research modes | ![Free tier](assets/access/free-tier.svg) ![Web](assets/access/web.svg) |
 | [Grok](https://grok.com) | xAI's conversational AI with real-time X and web access | ![Free tier](assets/access/free-tier.svg) ![Web](assets/access/web.svg) |
 | [Le Chat](https://chat.mistral.ai) | Mistral's AI assistant with web search and canvas | ![Free tier](assets/access/free-tier.svg) ![Web](assets/access/web.svg) |
-| [Seb AI](https://sebaioffical.lovable.app) | Free AI chat, no sign-up; S1 Mini-S3 + Coder free, S4/S4.1 premium; API | ![Free tier](assets/access/free-tier.svg) ![Web](assets/access/web.svg) |
+| [Seb AI](https://sebaioffical.lovable.app) | Free AI chat, no sign-up; S1 Mini-S3 + Coder free, S4/S4.1 premium; API | 💰 🌐 |
 
 <p align="right"><a href="#contents">Back to top</a></p>
 
