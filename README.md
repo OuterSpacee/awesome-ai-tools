@@ -24,7 +24,7 @@
 | **Creative** | [Image Generation](#ai-image-generation) `19` · [Video Generation](#ai-video-generation) `20` · [Audio & Music](#ai-audio--music) `13` · [Design & UI](#ai-design--ui) `11` |
 | **Coding and agents** | [Coding Tools](#ai-coding-tools) `27` · [Agent Frameworks](#ai-agent-frameworks) `19` · [MCP Servers & Tools](#mcp-servers--tools) `19` · [Workflow Automation](#ai-workflow-automation) `9` · [Development Frameworks](#ai-development-frameworks) `13` |
 | **Models and infrastructure** | [Open Source LLMs](#open-source-llms) `13` · [Model Serving & Inference](#model-serving--inference) `10` · [RAG & Vector Databases](#rag--vector-databases) `10` · [Self-Hosted AI Solutions](#self-hosted-ai-solutions) `12` · [APIs & Platforms](#ai-apis--platforms) `11` |
-| **Data, safety, learning** | [Data & Analytics](#ai-data--analytics) `9` · [Security](#ai-security) `6` · [Learning Resources](#ai-learning-resources) `9` |
+| **Data, safety, learning** | [Data & Analytics](#ai-data--analytics) `9` · [Security](#ai-security) `7` · [Learning Resources](#ai-learning-resources) `9` |
 
 If the list saves you time, a star helps other people find it.
 
@@ -480,7 +480,7 @@ AI-powered security tools and AI security testing.
 | [LLM Guard](https://github.com/protectai/llm-guard) | Security toolkit for LLM interactions | ![Free](assets/access/free.svg) ![Open source](assets/access/open-source.svg) |
 | [Guardrails AI](https://github.com/guardrails-ai/guardrails) | Input/output validation for LLMs | ![Free](assets/access/free.svg) ![Open source](assets/access/open-source.svg) |
 | [NeMo Guardrails](https://github.com/NVIDIA-NeMo/Guardrails) | NVIDIA's toolkit for safe LLM apps | ![Free](assets/access/free.svg) ![Open source](assets/access/open-source.svg) |
-| [Ironheights](https://github.com/Frank-Masciopinto/ironheights) | Rule-based pre-install scanner for AI agent skills and MCP tools (CLI + MCP) | 🟢 🔓 ⌨️ |
+| [Ironheights](https://github.com/Frank-Masciopinto/ironheights) | Rule-based pre-install scanner for AI agent skills and MCP tools (CLI + MCP) | ![Free](assets/access/free.svg) ![Open source](assets/access/open-source.svg) ![CLI](assets/access/cli.svg) |
 | [Lakera Guard](https://lakera.ai) | Real-time AI content security | ![Free tier](assets/access/free-tier.svg) ![Web](assets/access/web.svg) |
 | [Snyk](https://snyk.io) | AI-powered code security scanning | ![Free tier](assets/access/free-tier.svg) ![Web](assets/access/web.svg) |
 
