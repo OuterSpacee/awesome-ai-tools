@@ -20,7 +20,7 @@
 
 | Area | Categories |
 |---|---|
-| **Everyday** | [Chat & Assistants](#ai-chat--assistants) `16` · [Search Engines](#ai-search-engines) `10` · [Productivity](#ai-productivity) `16` · [Writing & Content](#ai-writing--content) `13` · [Browser Extensions](#ai-browser-extensions) `7` |
+| **Everyday** | [Chat & Assistants](#ai-chat--assistants) `16` · [Search Engines](#ai-search-engines) `11` · [Productivity](#ai-productivity) `16` · [Writing & Content](#ai-writing--content) `13` · [Browser Extensions](#ai-browser-extensions) `7` |
 | **Creative** | [Image Generation](#ai-image-generation) `19` · [Video Generation](#ai-video-generation) `20` · [Audio & Music](#ai-audio--music) `13` · [Design & UI](#ai-design--ui) `11` |
 | **Coding and agents** | [Coding Tools](#ai-coding-tools) `26` · [Agent Frameworks](#ai-agent-frameworks) `19` · [MCP Servers & Tools](#mcp-servers--tools) `19` · [Workflow Automation](#ai-workflow-automation) `9` · [Development Frameworks](#ai-development-frameworks) `12` |
 | **Models and infrastructure** | [Open Source LLMs](#open-source-llms) `13` · [Model Serving & Inference](#model-serving--inference) `10` · [RAG & Vector Databases](#rag--vector-databases) `10` · [Self-Hosted AI Solutions](#self-hosted-ai-solutions) `12` · [APIs & Platforms](#ai-apis--platforms) `11` |
@@ -231,7 +231,7 @@ AI-powered search engines and research tools.
 | [Brave AI Search](https://search.brave.com) | Privacy-focused AI search | ![Free](assets/access/free.svg) ![Web](assets/access/web.svg) |
 | [Exa](https://exa.ai) | AI-native search API for developers | ![Free tier](assets/access/free-tier.svg) ![Web](assets/access/web.svg) |
 | [Tavily](https://tavily.com) | Search API built specifically for AI agents | ![Free tier](assets/access/free-tier.svg) ![Web](assets/access/web.svg) |
-| [Keenable](https://keenable.ai) | Web search and page fetch API for AI agents, with SDKs, a CLI and an MCP server | 💰 🌐 |
+| [Keenable](https://keenable.ai) | Web search and page fetch API for AI agents, with SDKs, a CLI and an MCP server | ![Free tier](assets/access/free-tier.svg) ![Web](assets/access/web.svg) |
 | [Elicit](https://elicit.com) | AI research assistant for academic papers | ![Free tier](assets/access/free-tier.svg) ![Web](assets/access/web.svg) |
 | [IdeaHunter](https://ideahunter.today) | Startup idea research and validation for founders | ![Free tier](assets/access/free-tier.svg) ![Web](assets/access/web.svg) |
 | [Consensus](https://consensus.app) | AI search through scientific papers | ![Free tier](assets/access/free-tier.svg) ![Web](assets/access/web.svg) |
