@@ -95,7 +95,7 @@ AI-powered coding assistants, IDEs, and development tools.
 | [Codegen](https://codegen.com) | Large-scale codebase refactoring agent | ![Free tier](assets/access/free-tier.svg) ![Web](assets/access/web.svg) |
 | [OpenHands](https://github.com/OpenHands/OpenHands) | Open-source autonomous software engineering agent | ![Free](assets/access/free.svg) ![Open source](assets/access/open-source.svg) ![Web](assets/access/web.svg) |
 | [Goose](https://github.com/aaif-goose/goose) | Extensible open-source local AI agent for engineering tasks | ![Free](assets/access/free.svg) ![Open source](assets/access/open-source.svg) ![CLI](assets/access/cli.svg) |
-| [ProPR](https://github.com/integry/propr) | Run parallel agents in Docker and Git worktrees to turn issues into PRs | ![Free](assets/access/free.svg) ![Open source](assets/access/open-source.svg) ![Web](assets/access/web.svg) |
+| [ProPR](https://github.com/integry/propr) | Run parallel agents in Docker and Git worktrees to turn issues into PRs | ![Free tier](assets/access/free-tier.svg) ![Open source](assets/access/open-source.svg) ![Web](assets/access/web.svg) |
 | [ThreeNative Studio](https://threenative.com/studio/) | Chat with an AI agent to build 3D Three.js games with live preview | ![Paid](assets/access/paid.svg) ![Web](assets/access/web.svg) |
 
 <p align="right"><a href="#contents">Back to top</a></p>
@@ -203,7 +203,6 @@ AI tools for writing, editing, content creation, and copywriting.
 
 | Tool | Description | Access&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; |
 |------|-------------|--------|
-| [Akii: SEO & AI Search Optimizer](https://github.com/akii-technologies-ltd/akii-seo-ai-search-optimizer) | Claude Code plugin for SEO audits, content planning, and JSON-LD | ![Free](assets/access/free.svg) ![CLI](assets/access/cli.svg) ![Open source](assets/access/open-source.svg) |
 | [Grammarly](https://grammarly.com) | AI writing assistant with grammar and style checks | ![Free tier](assets/access/free-tier.svg) ![Web](assets/access/web.svg) ![Desktop](assets/access/desktop.svg) |
 | [ResumeAI](https://withresumeai.com/) | AI resume builder + free ATS checker | ![Free tier](assets/access/free-tier.svg) ![Web](assets/access/web.svg) |
 | [Jasper](https://jasper.ai) | Enterprise AI content platform | ![Paid](assets/access/paid.svg) ![Web](assets/access/web.svg) |
@@ -217,6 +216,7 @@ AI tools for writing, editing, content creation, and copywriting.
 | [Sudowrite](https://sudowrite.com) | AI creative/fiction writing assistant | ![Free tier](assets/access/free-tier.svg) ![Web](assets/access/web.svg) |
 | [ImagineYourBook](https://www.imagineyourbook.com/) | Drafts a full-length book from one brief, with Word and EPUB export | ![Free tier](assets/access/free-tier.svg) ![Web](assets/access/web.svg) |
 | [Lex](https://lex.page) | Minimalist AI-enhanced writing editor | ![Free tier](assets/access/free-tier.svg) ![Web](assets/access/web.svg) |
+| [Akii: SEO & AI Search Optimizer](https://github.com/akii-technologies-ltd/akii-seo-ai-search-optimizer) | Claude Code plugin for SEO audits, content planning, and JSON-LD | ![Free](assets/access/free.svg) ![CLI](assets/access/cli.svg) ![Open source](assets/access/open-source.svg) |
 
 <p align="right"><a href="#contents">Back to top</a></p>
 
