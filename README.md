@@ -194,6 +194,7 @@ Voice generation, music creation, audio editing, and speech-to-text tools.
 | [Deepgram](https://deepgram.com) | Fast, accurate speech-to-text API | ![Free tier](assets/access/free-tier.svg) ![Web](assets/access/web.svg) |
 | [AssemblyAI](https://assemblyai.com) | Speech-to-text with speaker diarization | ![Free tier](assets/access/free-tier.svg) ![Web](assets/access/web.svg) |
 | [Kokoro](https://github.com/hexgrad/kokoro) | Lightweight open-weight text-to-speech model (82M) | ![Free](assets/access/free.svg) ![Open source](assets/access/open-source.svg) |
+| [AudioSmith](https://actnow.dev/audiosmith) | Mac app for local text-to-speech, voice cloning and dubbing | 🟢 🔓 🖥️ |
 
 <p align="right"><a href="#contents">Back to top</a></p>
 
