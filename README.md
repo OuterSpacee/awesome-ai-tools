@@ -231,6 +231,7 @@ AI-powered search engines and research tools.
 | [Brave AI Search](https://search.brave.com) | Privacy-focused AI search | ![Free](assets/access/free.svg) ![Web](assets/access/web.svg) |
 | [Exa](https://exa.ai) | AI-native search API for developers | ![Free tier](assets/access/free-tier.svg) ![Web](assets/access/web.svg) |
 | [Tavily](https://tavily.com) | Search API built specifically for AI agents | ![Free tier](assets/access/free-tier.svg) ![Web](assets/access/web.svg) |
+| [Keenable](https://keenable.ai) | Web search and page fetch API for AI agents, with SDKs, a CLI and an MCP server | 💰 🌐 |
 | [Elicit](https://elicit.com) | AI research assistant for academic papers | ![Free tier](assets/access/free-tier.svg) ![Web](assets/access/web.svg) |
 | [IdeaHunter](https://ideahunter.today) | Startup idea research and validation for founders | ![Free tier](assets/access/free-tier.svg) ![Web](assets/access/web.svg) |
 | [Consensus](https://consensus.app) | AI search through scientific papers | ![Free tier](assets/access/free-tier.svg) ![Web](assets/access/web.svg) |
