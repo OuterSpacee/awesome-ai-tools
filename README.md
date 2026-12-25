@@ -21,7 +21,7 @@
 | Area | Categories |
 |---|---|
 | **Everyday** | [Chat & Assistants](#ai-chat--assistants) `16` · [Search Engines](#ai-search-engines) `11` · [Productivity](#ai-productivity) `16` · [Writing & Content](#ai-writing--content) `14` · [Browser Extensions](#ai-browser-extensions) `7` |
-| **Creative** | [Image Generation](#ai-image-generation) `19` · [Video Generation](#ai-video-generation) `21` · [Audio & Music](#ai-audio--music) `13` · [Design & UI](#ai-design--ui) `11` |
+| **Creative** | [Image Generation](#ai-image-generation) `19` · [Video Generation](#ai-video-generation) `22` · [Audio & Music](#ai-audio--music) `13` · [Design & UI](#ai-design--ui) `11` |
 | **Coding and agents** | [Coding Tools](#ai-coding-tools) `27` · [Agent Frameworks](#ai-agent-frameworks) `19` · [MCP Servers & Tools](#mcp-servers--tools) `19` · [Workflow Automation](#ai-workflow-automation) `9` · [Development Frameworks](#ai-development-frameworks) `13` |
 | **Models and infrastructure** | [Open Source LLMs](#open-source-llms) `13` · [Model Serving & Inference](#model-serving--inference) `10` · [RAG & Vector Databases](#rag--vector-databases) `10` · [Self-Hosted AI Solutions](#self-hosted-ai-solutions) `12` · [APIs & Platforms](#ai-apis--platforms) `11` |
 | **Data, safety, learning** | [Data & Analytics](#ai-data--analytics) `9` · [Security](#ai-security) `7` · [Learning Resources](#ai-learning-resources) `9` |
@@ -159,6 +159,7 @@ Text-to-video, image-to-video, and AI video editing tools.
 | [Synthesia](https://www.synthesia.io) | AI presenter videos for training and marketing | ![Free tier](assets/access/free-tier.svg) ![Web](assets/access/web.svg) |
 | [iArt](https://www.iart.ai/) | Motion graphics from prompts, refined via chat edits and exported as video | ![Free tier](assets/access/free-tier.svg) ![Web](assets/access/web.svg) |
 | [Magic Hour](https://magichour.ai) | Browser studio for generating and editing video, images and audio | ![Free tier](assets/access/free-tier.svg) ![Web](assets/access/web.svg) |
+| [aivd.ai](https://aivd.ai) | Pay-as-you-go multi-model AI video studio (Seedance 2.6, Kling 4.5, Veo 3.1, HappyWan) with transparent per-second cost calculator | ![Free tier](assets/access/free-tier.svg) ![Web](assets/access/web.svg) |
 
 ### Open Source / Self-Hosted
 
