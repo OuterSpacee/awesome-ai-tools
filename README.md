@@ -528,6 +528,7 @@ APIs and cloud platforms for integrating AI into your applications.
 | [Deepinfra](https://deepinfra.com) | Serverless LLM inference | Free credits |
 | [OpenRouter](https://openrouter.ai) | Unified API for all major models | Pay-per-use |
 | [Cerebras](https://cerebras.ai) | Fastest inference available | Free tier |
+| [Heli](https://getheli.ru) | OpenAI-compatible API, 1,500+ models | 13 models with the `:free` suffix |
 
 <p align="right"><a href="#contents">Back to top</a></p>
 
