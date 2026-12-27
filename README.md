@@ -152,6 +152,7 @@ Text-to-video, image-to-video, and AI video editing tools.
 | [Runway](https://runway.com) | Professional AI video editing and generation suite | ![Paid](assets/access/paid.svg) ![Web](assets/access/web.svg) |
 | [Pika](https://pika.art) | Creative video generation with style controls | ![Free tier](assets/access/free-tier.svg) ![Web](assets/access/web.svg) |
 | [LiveFaceSwap AI](https://livefaceswap.ai/) | Cloud webcam face swapping with browser preview and desktop camera output | ![Paid](assets/access/paid.svg) ![Web](assets/access/web.svg) ![Desktop](assets/access/desktop.svg) |
+| [LobbyClip](https://www.lobbyclip.com/) | Turns two photos into short duo videos for friends, couples and pets. | 💵 🌐 |
 | [Luma Dream Machine](https://lumalabs.ai) | Fast video generation with strong motion | ![Free tier](assets/access/free-tier.svg) ![Web](assets/access/web.svg) |
 | [Hailuo MiniMax](https://hailuoai.video) | High-quality video generation | ![Free tier](assets/access/free-tier.svg) ![Web](assets/access/web.svg) |
 | [CapCut](https://capcut.com) | AI-powered video editing for social content | ![Free tier](assets/access/free-tier.svg) ![Web](assets/access/web.svg) ![Desktop](assets/access/desktop.svg) |
