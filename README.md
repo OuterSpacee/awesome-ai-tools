@@ -294,6 +294,7 @@ Frameworks and tools for building autonomous AI agents.
 | [Browser Use](https://github.com/browser-use/browser-use) | Let AI agents control and automate the web browser | ![Free](assets/access/free.svg) ![Open source](assets/access/open-source.svg) |
 | [Agno](https://github.com/agno-agi/agno) | Build multi-agent systems with memory, knowledge and tools | ![Free](assets/access/free.svg) ![Open source](assets/access/open-source.svg) |
 | [Agent Barn](https://github.com/aai-labs/agent-barn) | Open-source control plane for AI agents on your own Kubernetes | ![Free](assets/access/free.svg) ![Open source](assets/access/open-source.svg) |
+| [Plex AI](https://github.com/pnetcloud/plex-ai) | Configure specialist coding agents and validate task handoffs | ![Open source](assets/access/open-source.svg) |
 
 <p align="right"><a href="#contents">Back to top</a></p>
 
