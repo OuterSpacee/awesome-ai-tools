@@ -60,6 +60,7 @@ General-purpose AI chat interfaces and personal assistants.
 <img src="assets/sections/ai-coding-tools.svg" alt="AI Coding Tools" width="100%">
 
 AI-powered coding assistants, IDEs, and development tools.
+- [IPtorch](https://iptorch.com) - Pay-per-run US and EP mechanical patent prior-art search and element-by-element claim charts, with a free MCP connector.
 
 ### IDE & Editor Integrations
 
