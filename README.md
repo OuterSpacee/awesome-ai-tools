@@ -159,6 +159,7 @@ Text-to-video, image-to-video, and AI video editing tools.
 | [Synthesia](https://www.synthesia.io) | AI presenter videos for training and marketing | ![Free tier](assets/access/free-tier.svg) ![Web](assets/access/web.svg) |
 | [iArt](https://www.iart.ai/) | Motion graphics from prompts, refined via chat edits and exported as video | ![Free tier](assets/access/free-tier.svg) ![Web](assets/access/web.svg) |
 | [Magic Hour](https://magichour.ai) | Browser studio for generating and editing video, images and audio | ![Free tier](assets/access/free-tier.svg) ![Web](assets/access/web.svg) |
+| [ClipReap](https://freeaiclipper.com/) | Turn long videos into captioned 9:16 clips with full-frame layouts | ![Free tier](assets/access/free-tier.svg) ![Web](assets/access/web.svg) |
 
 ### Open Source / Self-Hosted
 
