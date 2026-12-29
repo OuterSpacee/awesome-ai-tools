@@ -423,6 +423,7 @@ Model Context Protocol servers, clients, and ecosystem tools.
 | [Playwright MCP](https://github.com/microsoft/playwright-mcp) | Browser automation MCP server by Microsoft | ![Free](assets/access/free.svg) ![Open source](assets/access/open-source.svg) |
 | [npmscan](https://github.com/salemalem/npmscan-mcp-plugin) | MCP server + agent skills that check npm packages for malware and known CVEs | ![Free](assets/access/free.svg) ![Open source](assets/access/open-source.svg) |
 | [QuestionPunk MCP](https://www.questionpunk.com/features/mcp-server) | Draft surveys and read response reports and cross-tabs from an MCP client | ![Free tier](assets/access/free-tier.svg) ![Web](assets/access/web.svg) |
+| [Shuka Price](https://shukaplanet.com/developers/mcp/) | Free MCP server comparing AI subscription prices with sources | ![Free](assets/access/free.svg) ![Web](assets/access/web.svg) |
 | [agent-qa](https://vostride.com) | MCP test agent with persistent memory that learns from earlier runs | ![CLI](assets/access/cli.svg) |
 | [Datacircle](https://datacircle.dev) | Benchmarks of go-to-market API providers, with a free keyless MCP server | ![Free](assets/access/free.svg) ![Web](assets/access/web.svg) |
 | [ViralForge](https://github.com/fendouai/ViralForge) | Local video structure analysis and editable project exports via MCP | ![Free](assets/access/free.svg) ![Open source](assets/access/open-source.svg) ![CLI](assets/access/cli.svg) |
