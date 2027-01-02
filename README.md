@@ -259,6 +259,7 @@ Note-taking, meeting tools, task management, and workflow enhancement.
 | [Motion](https://usemotion.com) | AI-powered calendar and task scheduler | ![Paid](assets/access/paid.svg) ![Web](assets/access/web.svg) |
 | [NotebookLM](https://notebook.google.com) | Google's AI research tool with source-grounded answers | ![Free](assets/access/free.svg) ![Web](assets/access/web.svg) |
 | [Notion AI](https://www.notion.com) | AI layer across your entire Notion workspace | ![Free tier](assets/access/free-tier.svg) ![Web](assets/access/web.svg) ![Desktop](assets/access/desktop.svg) |
+| [OpeningsFirst](https://openingsfirst.com) | Job search inside ChatGPT and Claude, read from company career pages | 💰 🌐 |
 | [ORANO](https://oranoai.com) | Turns saved videos and articles into searchable summaries and step-by-step plans | ![Free tier](assets/access/free-tier.svg) ![Web](assets/access/web.svg) |
 | [Orkas](https://github.com/Orkas-AI/Orkas) | Open-source, local-first desktop AI team coordinated by a Commander in one chat. | ![Open source](assets/access/open-source.svg) ![Desktop](assets/access/desktop.svg) |
 | [Otter.ai](https://otter.ai) | AI meeting transcription and summaries | ![Free tier](assets/access/free-tier.svg) ![Web](assets/access/web.svg) |
